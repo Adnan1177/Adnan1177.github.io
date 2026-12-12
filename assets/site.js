@@ -9,8 +9,8 @@
   var ATTRS = ['aria-label', 'alt', 'title', 'content', 'data-diagram', 'data-sent'];
   var WA = '966568066176';
   var WA_TEXT = {
-    en: 'Hi Adnan, I would like to request a project.',
-    ar: 'السلام عليكم عدنان، أبغى أطلب مشروع.'
+    en: 'Hi Adnan, I saw your portfolio.',
+    ar: 'السلام عليكم عدنان، شفت البورتفوليو حقك.'
   };
 
   function saved() { try { return localStorage.getItem('lang'); } catch (e) { return null; } }

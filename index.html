@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- type: software (a full-stack developer who sells custom websites, integrations and AI models; site-kind software)
+<!-- type: software (the portfolio of a full-stack developer: websites, integrations and AI models; contact by phone, email and profiles only; site-kind software)
      deal: hero centred (data-enter), nav nav-centre (nav-mega re-dealt: one page, no feature pages), close close-type, footer footer-columns, rhythm dark-band (the integrations section), buttons arrow, mark stack
      palette: the owner's own colours from his current site (navy #0B1220, amber #E8A33D, teal #4FD1C5), set through start.mjs brand; type host (Host Grotesk + JetBrains Mono), Arabic set in IBM Plex Sans Arabic
      effect: grain-gradient (hero ground). moments: word-highlight (statement), line-carries-colour (integrations)
@@ -8,11 +8,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title data-ar="عدنان البنا: مطوّر Full Stack للمواقع والذكاء الاصطناعي في جدة" data-en="Adnan Albanna: full-stack developer for websites and AI in Jeddah">عدنان البنا: مطوّر Full Stack للمواقع والذكاء الاصطناعي في جدة</title>
-<meta name="description" content="يبني عدنان مواقع مخصصة وأنظمة حجز ودفع وربطاً مع واتساب وOdoo ونماذج ذكاء اصطناعي للشركات في السعودية." data-ar-content="يبني عدنان مواقع مخصصة وأنظمة حجز ودفع وربطاً مع واتساب وOdoo ونماذج ذكاء اصطناعي للشركات في السعودية." data-en-content="Adnan builds custom websites, booking and payment systems, WhatsApp and Odoo integrations and AI models for businesses in Saudi Arabia.">
+<title data-ar="عدنان البنا: بورتفوليو مطوّر Full Stack" data-en="Adnan Albanna: full-stack developer portfolio">عدنان البنا: بورتفوليو مطوّر Full Stack</title>
+<meta name="description" content="بورتفوليو عدنان البنا، مطوّر Full Stack: مواقع وأنظمة حجز ودفع وربط مع واتساب وOdoo ونماذج ذكاء اصطناعي." data-ar-content="بورتفوليو عدنان البنا، مطوّر Full Stack: مواقع وأنظمة حجز ودفع وربط مع واتساب وOdoo ونماذج ذكاء اصطناعي." data-en-content="Portfolio of Adnan Albanna, a full-stack developer: websites, booking and payment systems, WhatsApp and Odoo integrations and AI models.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
-<meta property="og:title" content="عدنان البنا: مطوّر Full Stack في جدة">
+<meta property="og:title" content="عدنان البنا: بورتفوليو مطوّر Full Stack">
 <meta property="og:description" content="مواقع وأنظمة حجز ودفع وربط مع واتساب وOdoo ونماذج ذكاء اصطناعي، من مطوّر واحد.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
@@ -107,7 +107,14 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 .hw__prompt { display: inline-flex; align-items: center; gap: 8px; font: 400 13px/1 var(--font-mono); color: #8a96ad; padding: 2px 4px 0; direction: ltr; justify-self: start; }
 .hw__caret { display: block; width: 7px; height: 14px; background: var(--teal); animation: hw-blink 1s steps(1) infinite; }
 @keyframes hw-blink { 50% { opacity: 0; } }
-.hw__chat { display: grid; gap: 8px; padding: 14px 20px 16px; }
+.hero__c .pill { margin-bottom: 8px; }
+.hw__jobs { display: grid; padding: 4px 20px 14px; }
+.hw__job { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid rgb(255 255 255 / .06); }
+.hw__job time { font: 500 13px/1.4 var(--font-mono); color: var(--teal); direction: ltr; text-align: start; }
+.hw__job p { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; min-width: 0; }
+.hw__job b { font-weight: 500; font-size: 17px; line-height: 1.35; color: #edeff3; }
+.hw__job span { color: #8c97ac; font-size: 14px; line-height: 1.4; }
+.hw__jobs .hw__prompt { margin-top: 10px; }
 .hw__msg { max-width: min(700px, 92%); padding: 9px 14px; border-radius: 14px; font-size: 15px; line-height: 1.45; }
 .hw__msg--me { justify-self: end; background: #17414c; color: #edf4f5; border-end-end-radius: 4px; }
 .hw__msg--bot { justify-self: start; background: #16233b; color: #edeff3; border-end-start-radius: 4px; }
@@ -124,7 +131,27 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 .pill .live { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 8px var(--teal); animation: hw-pulse 2.4s ease-in-out infinite; flex: none; }
 @keyframes hw-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(.75); } }
 @media (prefers-reduced-motion: reduce) { .hw__caret, .pill .live { animation: none; } }
-@media (max-width: 639px) { .hero--centred .hero__window > .ly-piece.hw { top: var(--s-4); } .hw__chat { padding: 12px 14px 14px; } .hw__console { padding: 9px 14px 7px; font-size: 12px; white-space: nowrap; } .hw__console > div:first-child, .hw__console .more { display: none; } .hw__msg { font-size: 14px; max-width: 94%; } .hw__bar .hw__app { display: none; } }
+@media (max-width: 639px) { .hero--centred .hero__window > .ly-piece.hw { top: var(--s-4); } .hw__jobs { padding: 2px 14px 12px; } .hw__job { grid-template-columns: 44px minmax(0, 1fr); column-gap: 10px; padding: 6px 0; } .hw__job b { font-size: 15px; } .hw__job span { flex-basis: 100%; font-size: 13px; } .hw__jobs .hw__prompt { margin-top: 6px; } .hw__console { display: none; } .hw__job { padding: 5px 0; } .hw__job b { line-height: 1.3; } }
+
+/* ------------------------------------------------------------------ contact: one list, no cards */
+.closing__cta { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); column-gap: 24px; row-gap: var(--s-6); align-items: start; }
+.closing__cta .section-head { grid-column: 1 / span 6; margin: 0; }
+.closing__cta .contact-list { grid-column: 7 / -1; }
+.contact-list { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.contact-list li { border-bottom: 1px solid var(--line); }
+.footer .contact-list li a:not(.btn) { display: grid; grid-template-columns: 40px minmax(0, 1fr) auto 20px; align-items: center; column-gap: var(--s-4); min-height: 68px; padding-block: var(--s-3); border-radius: 10px; transition: background-color .2s ease, padding .2s ease; }
+.footer .contact-list li a:not(.btn):hover { background: color-mix(in oklab, var(--ink) 5%, transparent); padding-inline: var(--s-3); }
+.c-ic { width: 40px; height: 40px; display: grid; place-items: center; border-radius: 11px; background: color-mix(in oklab, var(--ink) 8%, var(--bg)); box-shadow: inset 0 0 0 1px var(--line); }
+.c-ic svg { width: 20px; height: 20px; color: var(--teal); } .c-ic .ic { --ic-s: 22px; } .c-ic .ic-ink { filter: invert(1) brightness(1.15); }
+.ic-chip img[data-icon="github"] { filter: invert(1) brightness(1.15); }
+.c-name { font-weight: 500; font-size: 18px; }
+.c-val { color: var(--muted); font-size: 16px; text-align: end; white-space: nowrap; }
+.c-go svg { width: 18px; height: 18px; color: var(--muted); transition: transform .2s ease, color .2s ease; }
+html[dir="rtl"] .c-go svg { transform: scaleX(-1); }
+.contact-list a:hover .c-go svg { color: var(--p-accent); transform: translate(2px, -2px); }
+html[dir="rtl"] .contact-list a:hover .c-go svg { transform: translate(-2px, -2px) scaleX(-1); }
+@media (max-width: 1023px) { .closing__cta { grid-template-columns: minmax(0, 1fr); } .closing__cta .section-head, .closing__cta .contact-list { grid-column: 1 / -1; } }
+@media (max-width: 479px) { .footer .contact-list li a:not(.btn) { grid-template-columns: minmax(0, 1fr) auto 40px; grid-template-areas: "name val ic"; column-gap: var(--s-3); } .c-name { grid-area: name; } .c-val { grid-area: val; font-size: 14px; } .c-ic { grid-area: ic; } .c-go { display: none; } }
 
 /* ------------------------------------------------------------------ projects: one app window */
 .app.ui { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); margin-top: var(--s-7); background: var(--u-bg); border: 1px solid var(--u-border); border-radius: var(--u-r); box-shadow: var(--u-shadow); }
@@ -137,7 +164,7 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 }
 .app__pane--list { display: flex; flex-direction: column; }
 .pj-bar { display: flex; align-items: center; gap: 12px; height: 44px; flex: none; padding: 0 20px; border-bottom: 1px solid var(--u-line); color: var(--u-muted); font: 500 13px/1 var(--font-text); }
-.pj-list { flex: 1; display: grid; grid-template-rows: repeat(3, minmax(0, 1fr)); }
+.pj-list { flex: 1; display: grid; grid-template-rows: repeat(4, minmax(0, 1fr)); }
 .pj-row { align-content: center; display: grid; grid-template-columns: 44px minmax(0, 1fr); align-items: center; column-gap: 16px; row-gap: 2px; padding: 0 20px; text-align: start; border: 0; border-bottom: 1px solid var(--u-line); background: transparent; color: var(--u-ink); font: inherit; cursor: pointer; }
 .pj-row:last-child { border-bottom: 0; }
 .pj-row:hover { background: var(--u-fill); }
@@ -148,33 +175,43 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 .pj-row__logo svg { width: 24px; height: 24px; color: #0b1220; }
 .pj-row b { font: 500 17px/1.3 var(--font-text); }
 .pj-row span.sub { color: var(--u-muted); font-size: 14px; line-height: 1.4; }
-.pj-pane { display: flex; flex-direction: column; gap: 24px; height: 100%; padding: 32px; }
+.pj-pane { display: flex; flex-direction: column; gap: 20px; height: 100%; padding: 28px 32px; container-type: size; }
 .pj-pane[hidden] { display: none; }
 .pj-head { display: flex; align-items: center; flex-wrap: wrap; gap: 8px 14px; }
 .pj-title { font: var(--display-weight) 26px/1.2 var(--font-display); letter-spacing: var(--display-tracking); margin: 0; }
 .pj-chip { display: inline-flex; align-items: center; height: 26px; padding: 0 10px; border-radius: 99px; font-size: 13px; font-weight: 500; color: var(--u-accent-text); background: var(--u-tint); border: 1px solid var(--u-tint-2); }
-.pj-sum { margin: -8px 0 0; color: var(--u-muted); font-size: 16px; line-height: 1.55; max-width: 60ch; }
-.pj-flow { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 32px minmax(0, auto) 32px minmax(0, 1fr); align-items: center; gap: 8px; padding: 24px; border: 1px solid var(--u-line); border-radius: 14px; background: var(--u-fill); }
-.pj-col { display: grid; gap: 10px; }
-.pj-node { display: flex; align-items: center; gap: 10px; min-height: 48px; padding: 8px 14px; border-radius: 12px; background: var(--u-bg); border: 1px solid var(--u-line-2); font: 500 15px/1.25 var(--font-text); }
+.pj-sum { margin: -6px 0 0; color: var(--u-muted); font-size: 16px; line-height: 1.55; max-width: 60ch; }
+.pj-flow { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0, 1fr) 32px minmax(0, auto) 32px minmax(0, 1fr); align-items: center; gap: 8px; padding: 16px 24px; border: 1px solid var(--u-line); border-radius: 14px; background: var(--u-fill); }
+.pj-col { display: grid; gap: 8px; }
+.pj-node { display: flex; align-items: center; gap: 10px; min-height: 42px; padding: 6px 14px; border-radius: 11px; background: var(--u-bg); border: 1px solid var(--u-line-2); font: 500 15px/1.25 var(--font-text); }
 .pj-node .ic { --ic-s: 20px; }
 .pj-node svg.gl { width: 20px; height: 20px; flex: none; color: var(--u-accent-text); }
-.pj-node--core { background: var(--u-accent); color: var(--u-accent-ink); border-color: transparent; justify-content: center; text-align: center; min-height: 72px; padding: 10px 20px; font-size: 16px; }
+.pj-node--core { background: var(--u-accent); color: var(--u-accent-ink); border-color: transparent; justify-content: center; text-align: center; min-height: 64px; padding: 10px 20px; font-size: 16px; }
 .pj-node--core svg.gl { color: var(--u-accent-ink); }
 .pj-arrow { display: grid; place-items: center; color: var(--u-muted); }
 .pj-arrow svg { width: 18px; height: 18px; }
-.pj-built { list-style: none; margin: 0; padding: 0; display: grid; gap: 10px; }
+.pj-foot { margin-top: auto; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 14px 20px; padding-top: 16px; border-top: 1px solid var(--u-line); }
+.pj-tags { display: flex; flex-wrap: wrap; gap: 8px; }
+.pj-tag { display: inline-flex; align-items: center; height: 28px; padding: 0 11px; border-radius: 8px; font: 500 12.5px/1 var(--font-mono); color: var(--u-text-2); background: var(--u-fill-2); border: 1px solid var(--u-line); }
+.pj-links { display: flex; flex-wrap: wrap; gap: 10px; }
+.pj-links .btn { height: 44px; padding-inline: 18px; gap: 8px; }
+.pj-links .btn svg.gl { width: 16px; height: 16px; }
+.pj-soon { display: inline-flex; align-items: center; gap: 8px; color: var(--u-muted); font-size: 14px; }
+.pj-soon svg { width: 16px; height: 16px; flex: none; color: var(--u-accent-text); }
+html[dir="rtl"] .pj-links .btn svg.gl { transform: scaleX(-1); }
+.pj-built { list-style: none; margin: 0; padding: 0; display: grid; gap: 8px; }
+/* a short window drops the diagram and lets the list of what was built take its room */
+@container (max-height: 459px) { .pj-flow { display: none; } .pj-built { flex: 1; align-content: center; gap: 14px; } }
 .pj-built li { display: flex; gap: 10px; align-items: flex-start; font-size: 16px; line-height: 1.5; color: var(--u-text-2); }
 .pj-built svg { width: 18px; height: 18px; flex: none; margin-top: 3px; color: var(--u-accent-text); }
 @media (max-width: 1023px) {
   .app > .app__pane--list { max-height: none; }
-  .pj-list { grid-template-rows: none; grid-auto-rows: 72px; }
+  .pj-list { grid-template-rows: none; }
   .pj-row span.sub { display: none; }
-  .pj-pane { padding: 20px 20px 24px; }
-  .pj-flow { grid-template-columns: minmax(0, 1fr); }
-  .pj-arrow svg { transform: rotate(90deg); } html[dir="rtl"] .pj-arrow svg { transform: rotate(90deg); }
+  .pj-pane { padding: 20px 24px 22px; gap: 16px; }
+  .pj-list { grid-auto-rows: 64px; }
 }
-@media (max-width: 639px) { .app.ui.fill { flex: 0 0 auto; height: auto; } .app > .app__pane { overflow: visible; } .pj-pane { height: auto; } .pj-row { padding: 0 14px; column-gap: 12px; } .pj-row__logo { width: 36px; height: 36px; } .pj-row__logo .ic { --ic-s: 20px; } .pj-row b { font-size: 16px; } }
+@media (max-width: 639px) { .pj-pane { container-type: normal; } .pj-flow { grid-template-columns: minmax(0, 1fr); } .pj-arrow svg { transform: rotate(90deg); } html[dir="rtl"] .pj-arrow svg { transform: rotate(90deg); } .app.ui.fill { flex: 0 0 auto; height: auto; } .app > .app__pane { overflow: visible; } .pj-pane { height: auto; } .pj-row { padding: 0 14px; column-gap: 12px; } .pj-row__logo { width: 36px; height: 36px; } .pj-row__logo .ic { --ic-s: 20px; } .pj-row b { font-size: 16px; } }
 
 /* ------------------------------------------------------------------ the statement: centred in its screen */
 #how .t-label { margin-bottom: var(--s-4); }
@@ -258,13 +295,13 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
     <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span><span data-ar="عدنان">Adnan</span></a>
     <nav class="nav__links" aria-label="Main" data-ar-aria-label="التنقل الرئيسي">
       <div class="nav__item"><a class="nav__link" href="#projects" data-ar="المشاريع">Projects</a></div>
-      <div class="nav__item"><a class="nav__link" href="#services" data-ar="الخدمات">Services</a></div>
+      <div class="nav__item"><a class="nav__link" href="#services" data-ar="ما أبنيه">What I build</a></div>
       <div class="nav__item"><a class="nav__link" href="#integrations" data-ar="التكاملات">Integrations</a></div>
       <div class="nav__item"><a class="nav__link" href="#about" data-ar="نبذة">About</a></div>
     </nav>
     <div class="nav__actions">
       <button class="nav__link" type="button" data-lang-toggle lang="ar" aria-label="التبديل إلى العربية">العربية</button>
-      <a class="btn btn--primary" href="https://wa.me/966568066176" data-wa><span data-ar="اطلب مشروعك">Request a project</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <a class="btn btn--primary" href="#contact"><span data-ar="تواصل معي">Contact me</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
     </div>
     <button class="nav__toggle" type="button" aria-expanded="false" aria-label="Menu" data-ar-aria-label="القائمة">
       <svg width="18" height="18" viewBox="0 0 18 18" aria-hidden="true"><path d="M2 5h14M2 13h14" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/></svg>
@@ -273,35 +310,30 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
 </header>
 
 <main id="top">
-  <!-- HERO: centred headline, one project request in a window -->
+  <!-- HERO: centred headline, the experience log in a window -->
   <section class="hero hero--centred" data-enter aria-labelledby="hero-h">
     <div class="wrap"><div class="hero-text">
       <div class="hero__c">
-        <a class="pill" href="#projects"><i class="live" aria-hidden="true"></i><span data-ar="أستقبل مشاريع جديدة">Taking new projects</span><span class="muted" data-ar="جدة، السعودية">Jeddah, Saudi Arabia</span></a>
-        <h1 id="hero-h" data-ar="مطوّر Full&nbsp;Stack في جدة">Full-stack developer in Jeddah</h1>
-        <p class="hero__lead" data-ar="أبني مواقع وأنظمة حجز ودفع ونماذج ذكاء اصطناعي، وأربطها بواتساب وOdoo وقاعدة بياناتك. مطوّر واحد من أول تصميم إلى الإطلاق.">I build websites, booking and payment systems, and AI models, then connect them to WhatsApp, Odoo and your database. One developer from first design to launch.</p>
+        <a class="pill" href="#projects"><i class="live" aria-hidden="true"></i><span data-ar="البورتفوليو">Portfolio</span><span class="muted" data-ar="منذ 2022">Since 2022</span></a>
+        <h1 id="hero-h" data-ar="مطوّر Full&nbsp;Stack">Full-stack developer</h1>
+        <p class="hero__lead" data-ar="أبني مواقع وأنظمة حجز ودفع ونماذج ذكاء اصطناعي، وأربطها بواتساب وOdoo وقواعد البيانات. مطوّر واحد من أول تصميم إلى الإطلاق.">I build websites, booking and payment systems and AI models, and connect them to WhatsApp, Odoo and databases. One developer from first design to launch.</p>
         <div class="btn-row">
-          <a class="btn btn--primary" href="https://wa.me/966568066176" data-wa><span data-ar="اطلب مشروعك">Request a project</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+          <a class="btn btn--primary" href="#contact"><span data-ar="تواصل معي">Contact me</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#projects" data-ar="شاهد المشاريع">See the projects</a>
         </div>
       </div>
-      <div class="hero__window" data-fx="grain-gradient" data-fx-seed="7" role="img" aria-label="A project request on WhatsApp: the client asks for a booking website and the developer lists the features." data-ar-aria-label="طلب مشروع على واتساب: العميل يطلب موقع حجوزات والمطوّر يحدد المزايا.">
+      <div class="hero__window" data-fx="grain-gradient" data-fx-seed="7" role="img" aria-label="Work experience, newest first: meteorological data trainee at the National Center for Meteorology, freelance full-stack developer, programmer, and app UI and UX designer." data-ar-aria-label="الخبرات من الأحدث: متدرب بيانات الأرصاد في المركز الوطني للأرصاد، مطوّر Full Stack مستقل، مبرمج، ومصمم واجهات وتجربة المستخدم.">
         <div class="ly-piece hw" aria-hidden="true">
-          <div class="hw__bar"><span class="hw__dots"><i></i><i></i><i></i></span><b>status.log</b><span class="sp"></span><span class="hw__app"><img class="ic ic-16" src="assets/icons/whatsapp.svg" alt="" data-icon="whatsapp" width="24" height="24">WhatsApp</span></div>
+          <div class="hw__bar"><span class="hw__dots"><i></i><i></i><i></i></span><b>experience.log</b></div>
           <div class="hw__console">
             <div><span class="k">$</span> <span class="v">whoami</span>&nbsp;&nbsp;<span class="v">&gt; adnan_albanna</span></div>
             <div><span class="k">$</span> <span class="v">stack</span>&nbsp;&nbsp;<span class="t">&gt; Node.js · React · PostgreSQL</span><span class="t more"> · Python</span></div>
           </div>
-          <div class="hw__chat" data-ly-steps="900">
-            <div class="hw__msg hw__msg--me" data-ar="أبغى موقع حجوزات فيه دفع بالبطاقة والتحقق برسالة نصية وتحديثات على واتساب.">I need a booking website with card payment, SMS verification and WhatsApp updates.</div>
-            <div class="hw__msg hw__msg--bot" data-step data-ar="تمام. حجز ودفع ورمز تحقق وتحديثات واتساب، وكلها مربوطة بنظام العملاء عندك.">Understood. Booking, payment, an SMS code and WhatsApp updates, all linked to your CRM.</div>
-            <div class="hw__acts" data-step>
-              <span><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg><i data-ar="الحجز" style="font-style:normal">Booking</i></span>
-              <span><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg><i data-ar="الدفع" style="font-style:normal">Payment</i></span>
-              <span><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg><i data-ar="رمز التحقق" style="font-style:normal">SMS code</i></span>
-              <span><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg><i data-ar="واتساب" style="font-style:normal">WhatsApp</i></span>
-              <span><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg><i data-ar="ربط النظام" style="font-style:normal">CRM</i></span>
-            </div>
+          <div class="hw__jobs" data-ly-steps="900">
+            <div class="hw__job"><time>2025</time><p><b data-ar="متدرب بيانات الأرصاد">Meteorological data trainee</b><span data-ar="المركز الوطني للأرصاد">National Center for Meteorology</span></p></div>
+            <div class="hw__job" data-step><time>2024</time><p><b data-ar="مطوّر Full Stack">Full-stack developer</b><span data-ar="عمل حر ومشاريع">Freelance and project work</span></p></div>
+            <div class="hw__job" data-step><time>2023</time><p><b data-ar="مبرمج">Programmer</b><span data-ar="منصة ويب للمطورين">Web platform for developers</span></p></div>
+            <div class="hw__job" data-step><time>2022</time><p><b data-ar="مصمم واجهات وتجربة المستخدم">App UI/UX designer</b><span data-ar="واجهات ويب وجوال">Web and mobile interfaces</span></p></div>
             <div class="hw__prompt" data-step><span>$</span><i class="hw__caret"></i></div>
           </div>
         </div>
@@ -309,21 +341,26 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
     </div></div>
   </section>
 
-  <!-- PROJECTS: the product window, one project open at a time -->
+  <!-- PROJECTS: the product window, one project open at a time, each with its live link -->
   <section class="section" id="projects" style="--h: 1; --hm: 2" aria-labelledby="projects-h">
     <div class="wrap">
       <div class="grid grid--top">
-        <h2 id="projects-h" class="span-5" data-ar="مشاريع مبنية من الألف إلى الياء">Projects built end to end</h2>
-        <p class="t-lead span-6 start-7" data-ar="اختر مشروعاً لتعرف وظيفته وما بنيته فيه والأدوات التي يعمل بها.">Pick a project to see what it does, what I built for it and the tools behind it.</p>
+        <h2 id="projects-h" class="span-6" data-ar="مشاريع من الألف إلى الياء">Projects built end to end</h2>
+        <p class="t-lead span-6 start-7" data-ar="اختر مشروعاً لتعرف وظيفته وما بنيته فيه والأدوات التي يعمل بها، ثم افتح الموقع الحي.">Pick a project to see what it does, what I built for it and the tools behind it, then open the live site.</p>
       </div>
       <div class="ui ui-app app fill" data-projects>
         <div class="app__pane app__pane--list">
           <div class="pj-bar"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span data-ar="المشاريع">Projects</span></div>
           <div class="pj-list" role="tablist" aria-label="Projects" data-ar-aria-label="المشاريع">
-            <button class="pj-row" type="button" role="tab" id="tab-sds" aria-controls="pane-sds" aria-selected="true">
+            <button class="pj-row" type="button" role="tab" id="tab-syanatik" aria-controls="pane-syanatik" aria-selected="true">
+              <span class="pj-row__logo"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></svg></span>
+              <b data-ar="صيانتك">Syanatik</b>
+              <span class="sub" data-ar="منصة صيانة السيارات">Car maintenance platform</span>
+            </button>
+            <button class="pj-row" type="button" role="tab" id="tab-sds" aria-controls="pane-sds" aria-selected="false" tabindex="-1">
               <span class="pj-row__logo"><img class="ic" src="assets/icons/nextjs.svg" alt="" data-icon="nextjs" width="24" height="24" loading="lazy" decoding="async"></span>
-              <b data-ar="منصة SDS">SDS platform</b>
-              <span class="sub" data-ar="موقع شركة بميزات ذكاء اصطناعي">AI-enabled company website</span>
+              <b data-ar="حلول القيادة الذكية (SDS)">SDS</b>
+              <span class="sub" data-ar="موقع الشركة">Company website</span>
             </button>
             <button class="pj-row" type="button" role="tab" id="tab-armc" aria-controls="pane-armc" aria-selected="false" tabindex="-1">
               <span class="pj-row__logo"><img class="ic" src="assets/icons/whatsapp.svg" alt="" data-icon="whatsapp" width="24" height="24" loading="lazy" decoding="async"></span>
@@ -338,51 +375,33 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
           </div>
         </div>
         <div class="app__pane app__pane--open">
-          <div class="pj-pane" role="tabpanel" id="pane-sds" aria-labelledby="tab-sds">
-            <div class="pj-head"><p class="pj-title" data-ar="منصة SDS">SDS platform</p><span class="pj-chip" data-ar="Full Stack">Full-stack</span></div>
-            <p class="pj-sum" data-ar="موقع لشركة Smart Drive Solutions مبني بميزات ذكاء اصطناعي.">A website for Smart Drive Solutions, built with AI features.</p>
-            <div class="pj-flow">
-              <div class="pj-col"><div class="pj-node"><img class="ic" src="assets/icons/nextjs.svg" alt="" data-icon="nextjs" width="24" height="24" loading="lazy" decoding="async"><span data-ar="الموقع">Website</span></div></div>
-              <span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span>
-              <div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg><span data-ar="ميزات الذكاء الاصطناعي">AI features</span></div>
-              <span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span>
-              <div class="pj-col"><div class="pj-node"><img class="ic" src="assets/icons/postgres.svg" alt="" data-icon="postgres" width="23" height="24" loading="lazy" decoding="async"><span data-ar="قاعدة البيانات">Database</span></div><div class="pj-node"><img class="ic" src="assets/icons/aws.svg" alt="" data-icon="aws" width="40" height="24" loading="lazy" decoding="async"><span data-ar="الاستضافة">Hosting</span></div></div>
-            </div>
-            <ul class="pj-built">
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="بنيت الموقع وميزاته الذكية من الواجهة إلى قاعدة البيانات.">Built the website and its AI features, front end to database.</span></li>
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الواجهة بـ Next.js وقاعدة PostgreSQL على AWS.">Next.js front end, PostgreSQL database, hosted on AWS.</span></li>
-            </ul>
+          <div class="pj-pane" role="tabpanel" id="pane-syanatik" aria-labelledby="tab-syanatik">
+            <div class="pj-head"><p class="pj-title" data-ar="صيانتك">Syanatik</p><span class="pj-chip" data-ar="يعمل">Live</span></div>
+            <p class="pj-sum" data-ar="منصة بالذكاء الاصطناعي تربط أصحاب السيارات بمراكز الخدمة وموردي قطع الغيار.">An AI-powered platform that connects car owners, service centres and spare-parts suppliers.</p>
+            <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></svg><span data-ar="صاحب السيارة">Car owner</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7V5a2 2 0 0 1 2-2h2m10 0h2a2 2 0 0 1 2 2v2m0 10v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2m4-5h10"/></svg><span data-ar="رقم الهيكل">VIN</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg><span data-ar="مطابقة ذكية">AI matching</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg><span data-ar="مراكز الخدمة">Service centres</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12"/><path d="M3.29 7L12 12l8.71-5M7.5 4.27l9 5.15"/></g></svg><span data-ar="قطع الغيار">Spare parts</span></div></div></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="بنيت الموقع وميزاته الذكية من الواجهة إلى قاعدة البيانات.">Built the website and its AI features, front end to database.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الواجهة بـ Next.js وقاعدة PostgreSQL على AWS.">Next.js front end, PostgreSQL database, hosted on AWS.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Next.js</span><span class="pj-tag">PostgreSQL</span><span class="pj-tag">AWS</span></div><div class="pj-links"><a class="btn btn--primary" href="https://syanatik.com/" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Visit the site</span></a><a class="btn btn--secondary" href="https://app.syanatik.com" target="_blank" rel="noopener"><span data-ar="فتح التطبيق">Open the app</span></a></div></div>
+          </div>
+          <div class="pj-pane" role="tabpanel" id="pane-sds" aria-labelledby="tab-sds" hidden>
+            <div class="pj-head"><p class="pj-title" data-ar="حلول القيادة الذكية · SDS">SDS · Smart Drive Solutions</p><span class="pj-chip" data-ar="يعمل">Live</span></div>
+            <p class="pj-sum" data-ar="موقع الشركة لمنظومة خدمات سيارات بالذكاء الاصطناعي في السعودية.">The company website of an AI-powered automotive services ecosystem in Saudi Arabia.</p>
+            <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></svg><span data-ar="أصحاب السيارات">Car owners</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg><span data-ar="مراكز الخدمة">Service centres</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12"/><path d="M3.29 7L12 12l8.71-5M7.5 4.27l9 5.15"/></g></svg><span data-ar="الموردون">Suppliers</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg><span data-ar="منصة SDS">SDS platform</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"/></g></svg><span data-ar="موقع الشركة">Company website</span></div></div></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="موقع يعرّف بالمنصة والفريق وطرق التواصل.">A company site that explains the platform, the team and how to get in touch.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="محتوى بالعربي والإنجليزي.">Arabic and English content.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Company site</span><span class="pj-tag">AR + EN</span></div><div class="pj-links"><a class="btn btn--primary" href="https://www.sdsarabia.com/" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Visit the site</span></a></div></div>
           </div>
           <div class="pj-pane" role="tabpanel" id="pane-armc" aria-labelledby="tab-armc" hidden>
             <div class="pj-head"><p class="pj-title" data-ar="أفكار الريادة للاستشارات">ARMC consultations</p><span class="pj-chip" data-ar="قيد التنفيذ">In delivery</span></div>
             <p class="pj-sum" data-ar="موقع حجز استشارات بالعربي والإنجليزي، مربوط بنظام Odoo.">A consultation booking site in Arabic and English, linked to Odoo.</p>
-            <div class="pj-flow">
-              <div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20M6 14h2"/></g></svg><span data-ar="الدفع">Payment</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="12" height="20" x="6" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g></svg><span data-ar="رمز التحقق">SMS code</span></div><div class="pj-node"><img class="ic" src="assets/icons/whatsapp.svg" alt="" data-icon="whatsapp" width="24" height="24" loading="lazy" decoding="async"><span data-ar="واتساب">WhatsApp</span></div></div>
-              <span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span>
-              <div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"/></g></svg><span data-ar="الموقع">Website</span></div>
-              <span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span>
-              <div class="pj-col"><div class="pj-node"><img class="ic" src="assets/icons/odoo.svg" alt="" data-icon="odoo" width="24" height="24" loading="lazy" decoding="async"><span data-ar="Odoo CRM">Odoo CRM</span></div></div>
-            </div>
-            <ul class="pj-built">
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="دفع عند الحجز، وفاتورة بالبريد وواتساب.">Payment at booking, then an invoice by email and WhatsApp.</span></li>
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="رمز تحقق برسالة نصية وتحديثات حالة الطلب على واتساب.">SMS verification and request status updates on WhatsApp.</span></li>
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الطلبات تصل إلى Odoo، ولوحة إدارة للفريق.">Requests flow into Odoo, with an admin dashboard for the team.</span></li>
-            </ul>
+            <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20M6 14h2"/></g></svg><span data-ar="الدفع">Payment</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="12" height="20" x="6" y="2" rx="2" ry="2"/><path d="M12 18h.01"/></g></svg><span data-ar="رمز التحقق">SMS code</span></div><div class="pj-node"><img class="ic" src="assets/icons/whatsapp.svg" alt="" data-icon="whatsapp" width="24" height="24" loading="lazy" decoding="async"><span data-ar="واتساب">WhatsApp</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"/></g></svg><span data-ar="الموقع">Website</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><img class="ic" src="assets/icons/odoo.svg" alt="" data-icon="odoo" width="24" height="24" loading="lazy" decoding="async"><span data-ar="Odoo CRM">Odoo CRM</span></div></div></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="دفع عند الحجز، وفاتورة بالبريد وواتساب.">Payment at booking, then an invoice by email and WhatsApp.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="رمز تحقق برسالة نصية وتحديثات حالة الطلب على واتساب.">SMS verification and request status updates on WhatsApp.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الطلبات تصل إلى Odoo، ولوحة إدارة للفريق.">Requests flow into Odoo, with an admin dashboard for the team.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Odoo</span><span class="pj-tag">WhatsApp API</span><span class="pj-tag">Payments</span><span class="pj-tag">OTP</span></div><span class="pj-soon"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></g></svg><span data-ar="الرابط قريباً">Live link coming soon</span></span></div>
           </div>
           <div class="pj-pane" role="tabpanel" id="pane-ncm" aria-labelledby="tab-ncm" hidden>
             <div class="pj-head"><p class="pj-title" data-ar="نموذج الطقس الشديد">Severe-weather model</p><span class="pj-chip" data-ar="تدريب">Traineeship</span></div>
             <p class="pj-sum" data-ar="نموذج ذكاء اصطناعي بُني في المركز الوطني للأرصاد.">An AI model built at the National Center for Meteorology.</p>
-            <div class="pj-flow">
-              <div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 12L7 2m0 10l5-10m0 10l5-10m0 10l5-10M4.5 7h15M12 16v6"/></svg><span data-ar="محطات الرصد">Stations</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34M4 6h.01M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91M12 18h.01m5.98-6.34a6 6 0 0 1-2.22 5.01"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59l5.66-5.66"/></g></svg><span data-ar="الرادار">Radar</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 12a6 6 0 0 0-6-6m-9.176 4.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183M22 12A10 10 0 0 0 12 2M9 15l4-4"/></svg><span data-ar="السبر الجوي">Radiosonde</span></div></div>
-              <span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span>
-              <div class="pj-node pj-node--core"><img class="ic" src="assets/icons/python.svg" alt="" data-icon="python" width="24" height="24" loading="lazy" decoding="async"><span data-ar="نموذج ذكاء اصطناعي">AI model</span></div>
-              <span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span>
-              <div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242M16 14v6m-8-6v6m4-4v6"/></svg><span data-ar="أمطار غزيرة">Heavy rain</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.8 19.6A2 2 0 1 0 14 16H2m15.5-8a2.5 2.5 0 1 1 2 4H2m7.8-7.6A2 2 0 1 1 11 8H2"/></svg><span data-ar="عواصف رملية">Sandstorms</span></div></div>
-            </div>
-            <ul class="pj-built">
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="بنيت نموذجاً يتوقع الأمطار الغزيرة والعواصف الرملية.">Built a model that predicts heavy rain and sandstorms.</span></li>
-              <li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="عملت على بيانات المحطات والرادار والسبر الجوي.">Worked with station, radar and radiosonde data.</span></li>
-            </ul>
+            <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 12L7 2m0 10l5-10m0 10l5-10m0 10l5-10M4.5 7h15M12 16v6"/></svg><span data-ar="محطات الرصد">Stations</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34M4 6h.01M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91M12 18h.01m5.98-6.34a6 6 0 0 1-2.22 5.01"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59l5.66-5.66"/></g></svg><span data-ar="الرادار">Radar</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 12a6 6 0 0 0-6-6m-9.176 4.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183M22 12A10 10 0 0 0 12 2M9 15l4-4"/></svg><span data-ar="السبر الجوي">Radiosonde</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><img class="ic" src="assets/icons/python.svg" alt="" data-icon="python" width="24" height="24" loading="lazy" decoding="async"><span data-ar="نموذج ذكاء اصطناعي">AI model</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242M16 14v6m-8-6v6m4-4v6"/></svg><span data-ar="أمطار غزيرة">Heavy rain</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.8 19.6A2 2 0 1 0 14 16H2m15.5-8a2.5 2.5 0 1 1 2 4H2m7.8-7.6A2 2 0 1 1 11 8H2"/></svg><span data-ar="عواصف رملية">Sandstorms</span></div></div></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="بنيت نموذجاً يتوقع الأمطار الغزيرة والعواصف الرملية.">Built a model that predicts heavy rain and sandstorms.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="عملت على بيانات المحطات والرادار والسبر الجوي.">Worked with station, radar and radiosonde data.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Python</span><span class="pj-tag">Meteorological data</span></div><span class="pj-soon"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg><span data-ar="بُني في المركز، بلا صفحة عامة">Built at the NCM, no public page</span></span></div>
           </div>
         </div>
       </div>
@@ -393,12 +412,12 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <section class="section statement" id="how" style="--hm: 2" data-moment="word-highlight" aria-label="How I work" data-ar-aria-label="طريقة عملي">
     <div class="wrap">
       <p class="t-label" data-ar="طريقة عملي">How I work</p>
-      <p class="mo-wh__text" data-ar="أبني كل شيء بنفسي: التصميم وقاعدة البيانات والدفع، و<strong>رسالة واتساب</strong> التي تخبر عميلك بأن طلبه تمت الموافقة عليه.">I build the whole thing myself: the design, the database, the payment and the <strong>WhatsApp message</strong> that tells your customer the request is approved.</p>
+      <p class="mo-wh__text" data-ar="أبني كل شيء بنفسي: التصميم وقاعدة البيانات والدفع، و<strong>رسالة واتساب</strong> التي تخبر العميل بأن طلبه تمت الموافقة عليه.">I build the whole thing myself: the design, the database, the payment and the <strong>WhatsApp message</strong> that tells the customer the request is approved.</p>
       <ol class="how-flow">
         <li class="phase">
-          <div class="phase__h"><span class="phase__ic"><img class="ic" src="assets/icons/whatsapp.svg" alt="" data-icon="whatsapp" width="24" height="24" loading="lazy" decoding="async"></span><span class="phase__n">01</span></div>
-          <p class="phase__t" data-ar="الطلب">Brief</p>
-          <p class="phase__s" data-ar="على واتساب">On WhatsApp</p>
+          <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092a10 10 0 1 0-4.777-4.719"/></g></svg></span><span class="phase__n">01</span></div>
+          <p class="phase__t" data-ar="التخطيط">Plan</p>
+          <p class="phase__s" data-ar="المتطلبات والنطاق">Requirements and scope</p>
           <div class="phase__v v-chat" aria-hidden="true"><i class="me"></i><i class="bot"></i><span><b></b><b></b></span></div>
         </li>
         <li class="phase">
@@ -422,7 +441,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
         <li class="phase">
           <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></g></g></svg></span><span class="phase__n">05</span></div>
           <p class="phase__t" data-ar="الإطلاق">Launch</p>
-          <p class="phase__s" data-ar="على دومينك">On your domain</p>
+          <p class="phase__s" data-ar="على نطاقه الخاص">On its own domain</p>
           <div class="phase__v v-live" aria-hidden="true" dir="ltr"><span class="url"><i class="dot"></i>yourdomain.com</span><i class="line"></i><i class="line s"></i></div>
         </li>
       </ol>
@@ -438,7 +457,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
       <div class="grid">
         <article class="card card--row span-4">
           <h3 data-ar="يبني مواقع بالعربي والإنجليزي">Builds websites in Arabic and English</h3>
-          <p data-ar="نماذج حجز ولوحة تحكم وصفحات سريعة على نطاقك الخاص.">Booking forms, an admin dashboard and fast pages on your own domain.</p>
+          <p data-ar="نماذج حجز ولوحة تحكم وصفحات سريعة على نطاق خاص بها.">Booking forms, an admin dashboard and fast pages on its own domain.</p>
           <div class="panel panel--flush">
             <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ax:max(24px, 50% - 170px);--ay:36px;--ay-sm:16px" data-ui-loop>
               <div class="ui ui-panel ui-checks" data-ui="checklist">
@@ -448,7 +467,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
                   <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="صفحات بالعربي والإنجليزي">Arabic and English pages</span></li>
                   <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="نموذج الحجز">Booking form</span></li>
                   <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="لوحة التحكم">Admin dashboard</span></li>
-                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="ربط النطاق">Connect your domain</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="ربط النطاق">Connect the domain</span></li>
                   <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="الإطلاق">Launch</span></li>
                 </ul>
               </div>
@@ -501,10 +520,10 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <section class="section ground-inverse" id="integrations" data-moment="line-carries-colour" data-moment-opts='{"from": "base"}' aria-labelledby="integrations-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="integrations-h" data-ar="مرتبط بواتساب وOdoo وبوابة الدفع">Connected to WhatsApp, Odoo and your payment gateway</h2>
+        <h2 id="integrations-h" data-ar="مرتبط بواتساب وOdoo وبوابات الدفع">Connected to WhatsApp, Odoo and payment gateways</h2>
         <p data-ar="الطلبات والمدفوعات والرسائل تنتقل بين أدواتك تلقائياً.">Requests, payments and messages flow between your tools.</p>
       </div>
-      <div class="dg" data-diagram='{"layout":"hub","size":"band","alt":"The website connects WhatsApp, Odoo, a payment gateway, SMS codes, PostgreSQL and AWS.","center":{"label":"Your website","icon":"ui:globe"},"spokes":[{"label":"WhatsApp","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"Payment gateway","icon":"ui:credit-card"},{"label":"SMS code","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"}]}' data-ar-data-diagram='{"layout":"hub","size":"band","alt":"الموقع يربط واتساب وOdoo وبوابة الدفع ورموز التحقق وPostgreSQL وAWS.","center":{"label":"موقعك","icon":"ui:globe"},"spokes":[{"label":"واتساب","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"بوابة الدفع","icon":"ui:credit-card"},{"label":"رمز التحقق","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"}]}'></div>
+      <div class="dg" data-diagram='{"layout":"hub","size":"band","alt":"The website connects WhatsApp, Odoo, a payment gateway, SMS codes, PostgreSQL and AWS.","center":{"label":"The website","icon":"ui:globe"},"spokes":[{"label":"WhatsApp","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"Payment gateway","icon":"ui:credit-card"},{"label":"SMS code","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"}]}' data-ar-data-diagram='{"layout":"hub","size":"band","alt":"الموقع يربط واتساب وOdoo وبوابة الدفع ورموز التحقق وPostgreSQL وAWS.","center":{"label":"الموقع","icon":"ui:globe"},"spokes":[{"label":"واتساب","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"بوابة الدفع","icon":"ui:credit-card"},{"label":"رمز التحقق","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"}]}'></div>
     </div>
   </section>
 
@@ -515,6 +534,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
         <div class="span-5">
           <h2 id="about-h" data-ar="نبذة عن عدنان: الخلفية والشهادات">About Adnan: background and certifications</h2>
           <p class="t-lead" style="margin-top: var(--s-5)" data-ar="خريج تقنية المعلومات من الجامعة العربية المفتوحة، ومعتمد في Oracle APEX وOracle Cloud.">Information technology graduate of the Arab Open University, certified in Oracle APEX and Oracle Cloud.</p>
+          <div class="btn-row" style="margin-top: var(--s-6)"><a class="btn btn--primary" href="#contact"><span data-ar="تواصل معي">Contact me</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
         </div>
         <ul class="rows span-6 start-7">
           <li><span class="rows__name" data-ar="المركز الثاني في مسابقة وطنية للذكاء الاصطناعي">2nd place, national AI competition</span><span class="rows__value" data-ar="السعودية">Saudi Arabia</span></li>
@@ -552,20 +572,26 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <div class="wrap">
     <div class="closing__cta close--type">
       <div class="section-head">
-        <h2 id="close-h" data-ar="قل لي ما الذي تريد بناءه">Tell me what you need to build</h2>
-        <p data-ar="أرد عليك على واتساب.">I reply on WhatsApp.</p>
+        <h2 id="close-h" data-ar="تواصل معي">Get in touch</h2>
+        <p data-ar="على الرقم أو البريد أو حساباتي المهنية.">By phone, by email or on my professional profiles.</p>
       </div>
-      <a class="btn btn--primary btn--xl btn--wide" href="https://wa.me/966568066176" data-wa><span data-ar="اطلب مشروعك">Request a project</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
+      <ul class="contact-list">
+        <li><a href="tel:+966568066176"><span class="c-ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13.832 16.568a1 1 0 0 0 1.213-.303l.355-.465A2 2 0 0 1 17 15h3a2 2 0 0 1 2 2v3a2 2 0 0 1-2 2A18 18 0 0 1 2 4a2 2 0 0 1 2-2h3a2 2 0 0 1 2 2v3a2 2 0 0 1-.8 1.6l-.468.351a1 1 0 0 0-.292 1.233a14 14 0 0 0 6.392 6.384"/></svg></span><span class="c-name" data-ar="اتصال">Phone</span><span class="c-val" dir="ltr">+966 56 806 6176</span><span class="c-go"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10v10M7 17L17 7"/></svg></span></a></li>
+        <li><a href="https://wa.me/966568066176" data-wa target="_blank" rel="noopener"><span class="c-ic"><img class="ic" src="assets/icons/whatsapp.svg" alt="" data-icon="whatsapp" width="24" height="24" loading="lazy" decoding="async"></span><span class="c-name">WhatsApp</span><span class="c-val" data-ar="أرسل رسالة">Send a message</span><span class="c-go"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10v10M7 17L17 7"/></svg></span></a></li>
+        <li><a href="mailto:Adn.albanna@gmail.com"><span class="c-ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m22 7l-8.991 5.727a2 2 0 0 1-2.009 0L2 7"/><rect width="20" height="16" x="2" y="4" rx="2"/></g></svg></span><span class="c-name" data-ar="البريد الإلكتروني">Email</span><span class="c-val" dir="ltr">Adn.albanna@gmail.com</span><span class="c-go"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10v10M7 17L17 7"/></svg></span></a></li>
+        <li><a href="https://www.linkedin.com/in/adnan-albanna-b98096226" target="_blank" rel="noopener"><span class="c-ic"><img class="ic" src="assets/icons/linkedin.svg" alt="" data-icon="linkedin" width="24" height="24" loading="lazy" decoding="async"></span><span class="c-name">LinkedIn</span><span class="c-val" dir="ltr">adnan-albanna</span><span class="c-go"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10v10M7 17L17 7"/></svg></span></a></li>
+        <li><a href="https://github.com/Adnan1177" target="_blank" rel="noopener"><span class="c-ic"><img class="ic ic-ink" src="assets/icons/github.svg" alt="" data-icon="github" width="25" height="24" loading="lazy" decoding="async"></span><span class="c-name">GitHub</span><span class="c-val" dir="ltr">Adnan1177</span><span class="c-go"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M7 7h10v10M7 17L17 7"/></svg></span></a></li>
+      </ul>
     </div>
     <div class="closing__links">
       <div class="grid">
         <div class="span-3 stack-4">
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span><span data-ar="عدنان البنا">Adnan Albanna</span></a>
-          <p class="footer__lede" data-ar="مطوّر Full Stack في جدة.">Full-stack developer in Jeddah.</p>
+          <p class="footer__lede" data-ar="مطوّر Full Stack.">Full-stack developer.</p>
         </div>
-        <div class="span-3 footer__col"><h3 data-ar="الأعمال">Work</h3><ul><li><a href="#projects" data-ar="المشاريع">Projects</a></li><li><a href="#services" data-ar="الخدمات">Services</a></li></ul></div>
+        <div class="span-3 footer__col"><h3 data-ar="الأعمال">Work</h3><ul><li><a href="#projects" data-ar="المشاريع">Projects</a></li><li><a href="#services" data-ar="ما أبنيه">What I build</a></li></ul></div>
         <div class="span-3 footer__col"><h3 data-ar="المزيد">More</h3><ul><li><a href="#integrations" data-ar="التكاملات">Integrations</a></li><li><a href="#about" data-ar="نبذة">About</a></li></ul></div>
-        <div class="span-3 footer__col"><h3 data-ar="تواصل">Contact</h3><ul><li><a href="https://wa.me/966568066176" data-wa>WhatsApp</a></li><li><a href="mailto:Adn.albanna@gmail.com" data-ar="البريد الإلكتروني">Email</a></li><li><a href="https://www.linkedin.com/in/adnan-albanna-b98096226">LinkedIn</a></li></ul></div>
+        <div class="span-3 footer__col"><h3 data-ar="تواصل">Contact</h3><ul><li><a href="mailto:Adn.albanna@gmail.com" data-ar="البريد الإلكتروني">Email</a></li><li><a href="https://www.linkedin.com/in/adnan-albanna-b98096226" target="_blank" rel="noopener">LinkedIn</a></li><li><a href="https://github.com/Adnan1177" target="_blank" rel="noopener">GitHub</a></li></ul></div>
       </div>
       <div class="footer__legal">
         <span data-ar="© 2026 عدنان البنا">&copy; 2026 Adnan Albanna</span>
@@ -577,7 +603,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
 </footer>
 
 <nav class="actionbar" aria-label="Quick actions" data-ar-aria-label="إجراءات سريعة">
-  <a class="btn btn--primary" href="https://wa.me/966568066176" data-wa data-ar="اطلب مشروعك">Request a project</a>
+  <a class="btn btn--primary" href="tel:+966568066176" data-ar="اتصل بي">Call me</a>
 </nav>
 
 <script src="assets/site.js"></script>
