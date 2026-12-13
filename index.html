@@ -140,6 +140,11 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 button.loop-pause, button.ui-pause { display: none !important; }
 /* a link to a section glides there (site.js); nothing under the pointer reacts while the page is flying past */
 html.is-gliding body * { pointer-events: none !important; }
+/* the logo: the fused AD between code chevrons, in the accent (a page mark, same mask as the kit's marks) */
+.mark[data-mark="ad"] { --mark: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 43.5 24' fill='none' stroke='black' stroke-linecap='round' stroke-linejoin='round'%3E%3Cg stroke-width='2.5'%3E%3Cpath d='M6.6 7 2 12l4.6 5M36.6 7l4.6 5-4.6 5'/%3E%3C/g%3E%3Cg stroke-width='2.9' transform='translate%289 0%29'%3E%3Cpath d='M2 20.8 13 3.2v17.6M6.4 15.2H13M13 3.2h1.5a8.8 8.8 0 0 1 0 17.6H13'/%3E%3C/g%3E%3C/svg%3E"); width: 43.5px; height: 24px; }
+html .nav__logo .mark[data-mark="ad"] { width: 43.5px; height: 24px; }
+html .footer .nav__logo .mark[data-mark="ad"], html .closing__links .nav__logo .mark[data-mark="ad"] { width: 1.45em; height: 0.8em; }
+@media (max-width: 639px) { html .nav__logo .mark[data-mark="ad"] { width: 40px; height: 22px; } }
 .ui-pause-beside { padding-right: 0; padding-inline-end: 0; }
 
 /* ------------------------------------------------------------------ contact: one list, no cards */
@@ -412,7 +417,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
 <header class="nav nav--centre">
   <div class="wrap nav__bar">
     <a class="skip-link" href="#top" data-ar="تخطَّ إلى المحتوى">Skip to content</a>
-    <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span><span data-ar="عدنان">Adnan</span></a>
+    <a class="nav__logo" href="#top"><span class="mark" data-mark="ad" aria-hidden="true"></span><span data-ar="عدنان">Adnan</span></a>
     <nav class="nav__links" aria-label="Main" data-ar-aria-label="التنقل الرئيسي">
       <div class="nav__item"><a class="nav__link" href="#projects" data-ar="المشاريع">Projects</a></div>
       <div class="nav__item"><a class="nav__link" href="#services" data-ar="ما أبنيه">What I build</a></div>
@@ -725,7 +730,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
     <div class="closing__links">
       <div class="grid">
         <div class="span-3 stack-4">
-          <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span><span data-ar="عدنان البنا">Adnan Albanna</span></a>
+          <a class="nav__logo" href="#top"><span class="mark" data-mark="ad" aria-hidden="true"></span><span data-ar="عدنان البنا">Adnan Albanna</span></a>
           <p class="footer__lede" data-ar="مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack.">AI software engineer and full-stack developer.</p>
         </div>
         <div class="span-3 footer__col"><h3 data-ar="الأعمال">Work</h3><ul><li><a href="#projects" data-ar="المشاريع">Projects</a></li><li><a href="#services" data-ar="ما أبنيه">What I build</a></li></ul></div>
