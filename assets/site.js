@@ -89,4 +89,54 @@
   window.addEventListener('load', function () { fitLog(); setTimeout(fitLog, 1100); });
   if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLog);
   window.__fitLog = fitLog;
+  // ---- smooth, eased scroll to a section for every in-page link (nav, buttons, footer, the logo)
+  var calm = matchMedia('(prefers-reduced-motion: reduce)');
+  var glideNow = null;
+  function ease(t) { return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2; }   // in-out cubic: quick to leave, fast middle, soft landing
+  function stopGlide() {
+    if (!glideNow) return;
+    cancelAnimationFrame(glideNow.id);
+    glideNow = null;
+    root.classList.remove('is-gliding');
+  }
+  function glide(y, done) {
+    stopGlide();
+    var from = window.scrollY, dist = y - from;
+    if (Math.abs(dist) < 2 || calm.matches) { window.scrollTo(0, y); if (done) done(); return; }
+    var dur = Math.min(1400, Math.max(700, 420 + Math.abs(dist) * 0.22));
+    var t0 = performance.now(), st = { id: 0 };
+    glideNow = st;
+    root.classList.add('is-gliding');
+    function step(now) {
+      var k = Math.min(1, (now - t0) / dur);
+      window.scrollTo(0, from + dist * ease(k));
+      if (k < 1) st.id = requestAnimationFrame(step);
+      else { glideNow = null; root.classList.remove('is-gliding'); if (done) done(); }
+    }
+    st.id = requestAnimationFrame(step);
+  }
+  // the visitor takes the page back the moment they wheel, touch, drag the bar or press a scrolling key
+  ['wheel', 'touchstart', 'mousedown'].forEach(function (ev) { window.addEventListener(ev, stopGlide, { passive: true }); });
+  window.addEventListener('keydown', function (e) { if (/^(Arrow|Page|Home$|End$| $)/.test(e.key)) stopGlide(); }, { passive: true });
+
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href^="#"]');
+    if (!a || a.classList.contains('skip-link')) return;
+    var id = decodeURIComponent(a.getAttribute('href').slice(1));
+    var el = id && document.getElementById(id);
+    if (!el) return;
+    e.preventDefault();
+    if (location.hash !== '#' + id) { try { history.pushState(null, '', location.pathname + location.search + '#' + id); } catch (x) { /* file:// */ } }
+    function go() {
+      var max = document.documentElement.scrollHeight - window.innerHeight;
+      var y = Math.max(0, Math.min(el.getBoundingClientRect().top + window.scrollY, max));
+      glide(y, function () {
+        if (!el.hasAttribute('tabindex')) el.setAttribute('tabindex', '-1');
+        el.focus({ preventScroll: true });
+      });
+    }
+    // the phone menu locks the page while it is open and closes on this same click: start once it has let go
+    if (document.body.classList.contains('nav-locked')) setTimeout(go, 70); else go();
+  });
 })();
