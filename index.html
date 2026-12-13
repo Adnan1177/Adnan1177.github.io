@@ -1,5 +1,5 @@
 <!doctype html>
-<!-- type: software (the portfolio of a full-stack developer: websites, integrations and AI models; contact by phone, email and profiles only; site-kind software)
+<!-- type: software (the portfolio of an AI software engineer and full-stack developer: AI-enabled platforms, websites, integrations and AI models; contact by phone, email and profiles only; site-kind software)
      deal: hero centred (data-enter), nav nav-centre (nav-mega re-dealt: one page, no feature pages), close close-type, footer footer-columns, rhythm dark-band (the integrations section), buttons arrow, mark stack
      palette: the owner's own colours from his current site (navy #0B1220, amber #E8A33D, teal #4FD1C5), set through start.mjs brand; type host (Host Grotesk + JetBrains Mono), Arabic set in IBM Plex Sans Arabic
      effect: grain-gradient (hero ground). moments: word-highlight (statement), line-carries-colour (integrations)
@@ -8,12 +8,12 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title data-ar="عدنان البنا: بورتفوليو مطوّر Full Stack" data-en="Adnan Albanna: full-stack developer portfolio">عدنان البنا: بورتفوليو مطوّر Full Stack</title>
-<meta name="description" content="بورتفوليو عدنان البنا، مطوّر Full Stack: مواقع وأنظمة حجز ودفع وربط مع واتساب وOdoo ونماذج ذكاء اصطناعي." data-ar-content="بورتفوليو عدنان البنا، مطوّر Full Stack: مواقع وأنظمة حجز ودفع وربط مع واتساب وOdoo ونماذج ذكاء اصطناعي." data-en-content="Portfolio of Adnan Albanna, a full-stack developer: websites, booking and payment systems, WhatsApp and Odoo integrations and AI models.">
+<title data-ar="عدنان البنا: مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack" data-en="Adnan Albanna: AI software engineer and full-stack developer">عدنان البنا: مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack</title>
+<meta name="description" content="بورتفوليو عدنان البنا، مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack: مواقع ومنصات مدعومة بالذكاء الاصطناعي مبنية بـ Next.js وNode.js وPostgreSQL وAWS." data-ar-content="بورتفوليو عدنان البنا، مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack: مواقع ومنصات مدعومة بالذكاء الاصطناعي مبنية بـ Next.js وNode.js وPostgreSQL وAWS." data-en-content="Portfolio of Adnan Albanna, an AI software engineer and full-stack developer: AI-enabled websites and platforms built with Next.js, Node.js, PostgreSQL and AWS.">
 <meta property="og:type" content="website">
 <meta property="og:locale" content="ar_SA">
-<meta property="og:title" content="عدنان البنا: بورتفوليو مطوّر Full Stack">
-<meta property="og:description" content="مواقع وأنظمة حجز ودفع وربط مع واتساب وOdoo ونماذج ذكاء اصطناعي، من مطوّر واحد.">
+<meta property="og:title" content="عدنان البنا: مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack">
+<meta property="og:description" content="مواقع ومنصات مدعومة بالذكاء الاصطناعي، مبنية من الألف إلى الياء بـ Next.js وNode.js وPostgreSQL وAWS.">
 <meta property="og:image" content="share.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
@@ -68,6 +68,7 @@ html[lang="ar"] { --display-tracking: 0; --display-tracking-xl: 0; }
 html[lang="ar"] body { letter-spacing: 0; }
 html[lang="ar"] :is(h1, h2, h3, .t-lead, .hero__lead, .footer__lede, .btn) { letter-spacing: 0; }
 html[lang="ar"] h1 { line-height: 1.22; }
+html[lang="ar"] .hero--centred h1 { max-width: 24ch; font-size: calc(var(--ly-h1) * .82); }
 html[lang="ar"] h2 { line-height: 1.3; }
 html[lang="ar"] :is(h3, .t-card) { line-height: 1.4; }
 html[lang="ar"] :is(p, li, dd, .t-lead, .hero__lead) { line-height: 1.75; }
@@ -109,12 +110,14 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 @keyframes hw-blink { 50% { opacity: 0; } }
 .hero__c .pill { margin-bottom: 8px; }
 .hw__jobs { display: grid; padding: 4px 20px 14px; }
-.hw__job { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 9px 0; border-bottom: 1px solid rgb(255 255 255 / .06); }
+.hw__job { display: grid; grid-template-columns: 64px minmax(0, 1fr); column-gap: 16px; align-items: baseline; padding: 6px 0; border-bottom: 1px solid rgb(255 255 255 / .06); }
 .hw__job time { font: 500 13px/1.4 var(--font-mono); color: var(--teal); direction: ltr; text-align: start; }
 .hw__job p { margin: 0; display: flex; flex-wrap: wrap; align-items: baseline; gap: 2px 14px; min-width: 0; }
 .hw__job b { font-weight: 500; font-size: 17px; line-height: 1.35; color: #edeff3; }
 .hw__job span { color: #8c97ac; font-size: 14px; line-height: 1.4; }
 .hw__jobs .hw__prompt { margin-top: 10px; }
+.hw__job[data-fit="off"], .hw__prompt[data-fit="off"] { display: none; }
+@media (min-width: 640px) and (max-height: 820px) { .hw__console { display: none; } }
 .hw__msg { max-width: min(700px, 92%); padding: 9px 14px; border-radius: 14px; font-size: 15px; line-height: 1.45; }
 .hw__msg--me { justify-self: end; background: #17414c; color: #edf4f5; border-end-end-radius: 4px; }
 .hw__msg--bot { justify-self: start; background: #16233b; color: #edeff3; border-end-start-radius: 4px; }
@@ -131,7 +134,7 @@ html[dir="rtl"] .nav__link::before { left: var(--s-3); right: var(--s-3); }
 .pill .live { width: 8px; height: 8px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 8px var(--teal); animation: hw-pulse 2.4s ease-in-out infinite; flex: none; }
 @keyframes hw-pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: .4; transform: scale(.75); } }
 @media (prefers-reduced-motion: reduce) { .hw__caret, .pill .live { animation: none; } }
-@media (max-width: 639px) { .hero--centred .hero__window > .ly-piece.hw { top: var(--s-4); } .hw__jobs { padding: 2px 14px 12px; } .hw__job { grid-template-columns: 44px minmax(0, 1fr); column-gap: 10px; padding: 6px 0; } .hw__job b { font-size: 15px; } .hw__job span { flex-basis: 100%; font-size: 13px; } .hw__jobs .hw__prompt { margin-top: 6px; } .hw__console { display: none; } .hw__job { padding: 5px 0; } .hw__job b { line-height: 1.3; } }
+@media (max-width: 639px) { .hero--centred .hero__window > .ly-piece.hw { top: 10px; } .hw__job p { gap: 0 14px; } .hw__jobs { padding: 2px 14px 12px; } .hw__job { grid-template-columns: 44px minmax(0, 1fr); column-gap: 10px; padding: 6px 0; } .hw__job b { font-size: 15px; } .hw__job span { flex-basis: 100%; font-size: 13px; } .hw__jobs .hw__prompt { margin-top: 6px; } .hw__console { display: none; } .hw__job { padding: 4px 0; } .hw__job b { line-height: 1.3; } }
 
 /* the effects run on their own, all the time, with no play or pause control (the owner's choice; reduced motion still holds them still) */
 button.loop-pause, button.ui-pause { display: none !important; }
@@ -219,19 +222,41 @@ html[dir="rtl"] .pj-links .btn svg.gl { transform: scaleX(-1); }
 
 /* ------------------------------------------------------------------ the statement: centred in its screen */
 #how .t-label { margin-bottom: var(--s-4); }
-#how .mo-wh__text { font-size: clamp(30px, 3.9vw, 56px); max-width: 1200px; }
+#how .mo-wh__text { font-size: clamp(28px, 3.3vw, 52px); max-width: 1200px; }
 @media (min-width: 640px) { #how { padding-top: 88px; } }
+/* tall screens: the experience window centres its log, and the lighter sections sit in the middle of their screen */
+@media (min-width: 1280px) and (min-height: 1050px) {
+  .hero--centred .hero__window > .ly-piece.hw { top: 50%; transform: translate(-50%, -50%); }
+  .hw__console { font-size: 14px; padding: 18px 24px 14px; } .hw__jobs { padding: 6px 24px 18px; } .hw__job { padding: 14px 0; } .hw__job b { font-size: 20px; }
+}
+@media (min-width: 1280px) { :is(#services, #about, #integrations, #projects) > .wrap { display: flex; flex-direction: column; justify-content: safe center; } }
+@media (min-width: 1280px) { #about .grid { flex: none; } }
+@media (min-width: 1024px) and (min-height: 1000px) { #projects .app.fill { flex: 0 0 min(720px, 62svh); } }
+/* about: four facts under the lead */
+.facts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); margin: var(--s-6) 0 0; border-top: 1px solid var(--line); }
+.fact { padding: 16px 0 14px; border-bottom: 1px solid var(--line); }
+.fact:nth-child(odd) { padding-inline-end: 20px; }
+.fact:nth-child(even) { padding-inline-start: 20px; border-inline-start: 1px solid var(--line); }
+.fact dt { font: 560 36px/1 var(--font-display, var(--font-text)); letter-spacing: -.02em; color: var(--ink); }
+.fact dd { margin: 10px 0 0; font-size: 14px; line-height: 1.45; color: var(--muted); max-width: 26ch; }
+html[lang="ar"] .fact dd { line-height: 1.7; font-size: 14.5px; }
+@media (max-width: 639px) { .fact { padding: 12px 0 10px; } .fact dt { font-size: 30px; } .fact dd { margin-top: 6px; } .facts { margin-top: var(--s-5); } #about .rows > li { padding-block: 10px; } html[lang="ar"] .fact dd { line-height: 1.5; } html[lang="ar"] #about .rows__name, html[lang="ar"] #about .rows__value { line-height: 1.5; } #about .rows__value { white-space: normal; font-size: 15px; max-width: 14ch; } }
+#about .span-5 { max-width: 560px; }
+@media (min-width: 640px) and (max-width: 1279px) { #how { --h: 2; } }
+@media (min-width: 640px) and (max-width: 1279px) and (min-height: 1150px) { #how { --h: 1; } #how .phase__v { display: none; } #how .phase { min-height: 0; } }
 #how > .wrap { display: flex; flex-direction: column; }
+@media (min-width: 1280px) { #how > .wrap { justify-content: safe center; } }
+@media (min-width: 640px) { #how { display: flex; flex-direction: column; justify-content: center; } }
 /* the five stages of a project, set in a row on one hairline: warm to cool, brief to launch */
 .how-flow { --u-line-2: color-mix(in oklab, #edeff3 15%, transparent); --u-fill-2: color-mix(in oklab, #edeff3 7%, #0d1626); --u-fill-3: color-mix(in oklab, #edeff3 11%, #0d1626);
-  position: relative; margin-top: auto; display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; padding: 0; overflow: hidden; border-radius: 20px;
+  position: relative; flex: none; margin-top: var(--s-6); display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); list-style: none; padding: 0; overflow: hidden; border-radius: 20px;
   background: radial-gradient(90% 120% at 0% 0%, rgb(79 209 197 / .07), transparent 60%), #0d1626; box-shadow: inset 0 0 0 1px var(--u-line-2), 0 30px 60px -30px rgb(0 0 0 / .6); }
 .how-flow::before { content: ""; position: absolute; inset-inline: 0; top: 0; height: 2px; z-index: 2;
   background: linear-gradient(90deg, var(--p-accent), color-mix(in oklab, var(--p-accent) 35%, var(--teal)) 45%, var(--teal)); }
 #how .mo-wh__text { margin-bottom: var(--s-6); }
 html[dir="rtl"] .phase__s { font-family: var(--font-text); letter-spacing: 0; font-size: 14px; }
 html[dir="rtl"] .how-flow::before { background: linear-gradient(270deg, var(--p-accent), color-mix(in oklab, var(--p-accent) 35%, var(--teal)) 45%, var(--teal)); }
-.phase { position: relative; z-index: 1; display: flex; flex-direction: column; padding: 28px 24px 24px; min-height: 300px; }
+.phase { position: relative; z-index: 1; display: flex; flex-direction: column; padding: 26px 22px 22px; min-height: 420px; }
 .phase + .phase::before { content: ""; position: absolute; inset-block: 0; inset-inline-start: 0; width: 1px; background: var(--u-line-2); }
 .phase__h { display: flex; align-items: flex-start; justify-content: space-between; gap: 12px; }
 .phase__n { font: 500 12px/1 var(--font-mono); letter-spacing: .08em; color: #8a96ad; padding-top: 2px; }
@@ -240,7 +265,14 @@ html[dir="rtl"] .how-flow::before { background: linear-gradient(270deg, var(--p-
 .phase:first-child .phase__ic { box-shadow: inset 0 0 0 1px color-mix(in oklab, var(--p-accent) 45%, transparent); }
 .phase__t { margin: 18px 0 0; font: 500 20px/1.25 var(--font-text); letter-spacing: -.01em; color: var(--ink); }
 .phase__s { margin: 4px 0 0; font: 400 13px/1.4 var(--font-mono); color: var(--muted); }
-.phase__v { margin-top: auto; padding-top: 18px; display: grid; gap: 6px; min-height: 96px; align-content: end; }
+.phase__d { margin: 14px 0 0; font: 400 14px/1.5 var(--font-text); color: color-mix(in oklab, var(--ink) 82%, var(--bg)); text-wrap: pretty; }
+html[lang="ar"] .phase__d { line-height: 1.75; font-size: 14.5px; }
+.phase__v { margin-top: auto; padding-top: 16px; display: grid; gap: 6px; min-height: 88px; align-content: end; }
+.phase__f { display: flex; flex-wrap: wrap; align-items: baseline; align-content: flex-start; gap: 8px 10px; margin-top: 16px; padding-top: 14px; min-height: 76px; border-top: 1px solid var(--u-line-2); }
+.phase__f b { font: 560 28px/1 var(--font-display, var(--font-text)); letter-spacing: -.02em; color: var(--ink); }
+.phase__f span:not(.ic-chip) { font-size: 13px; line-height: 1.35; color: var(--muted); }
+.phase__f--tools { align-items: center; gap: 8px; }
+.phase__f .ic-chip { height: 32px; font-size: 13px; }
 .phase__v i, .phase__v b { display: block; border-radius: 8px; }
 /* brief: a request and its reply */
 .v-chat .me { width: 68%; height: 22px; justify-self: end; background: #17414c; border-end-end-radius: 3px; }
@@ -265,15 +297,25 @@ html[dir="rtl"] .how-flow::before { background: linear-gradient(270deg, var(--p-
 .v-live .dot { width: 7px; height: 7px; border-radius: 50%; background: var(--teal); box-shadow: 0 0 8px var(--teal); }
 .v-live .line { height: 6px; width: 78%; background: var(--u-fill-2); } .v-live .line.s { width: 52%; }
 @media (max-width: 1279px) { .how-flow { grid-template-columns: repeat(3, minmax(0, 1fr)); } .phase:nth-child(3n+1)::before { display: none; } .phase:nth-child(n+4) { box-shadow: inset 0 1px 0 var(--u-line-2); } .phase:last-child { grid-column: span 2; } .phase:nth-child(4)::before { display: none; } .phase:nth-child(5)::before { display: block; } }
+@media (max-width: 767px) { #how .phase__v { display: none; } #how .phase__f { margin-top: 12px; padding-top: 12px; min-height: 0; } #how .phase__d { margin-top: 10px; } }
+@media (max-width: 639px) {
+  #how .phase { display: grid; grid-template-columns: 44px minmax(0, 1fr) auto; grid-template-areas: "ic t n" "ic s n" "d d d" "f f f"; column-gap: 14px; align-items: center; }
+  #how .phase__h { display: contents; }
+  #how .phase__ic { grid-area: ic; } #how .phase__n { grid-area: n; align-self: start; }
+  #how .phase__t { grid-area: t; margin: 0; align-self: end; } #how .phase__s { grid-area: s; margin: 0; align-self: start; }
+  #how .phase__d { grid-area: d; margin-top: 14px; } #how .phase__f { grid-area: f; }
+}
 @media (max-width: 767px) { .how-flow { grid-template-columns: minmax(0, 1fr); margin-top: 0; } .phase, .phase:last-child { grid-column: auto; min-height: 0; padding: 20px 20px 18px; } .phase + .phase { box-shadow: inset 0 1px 0 var(--u-line-2); } .phase + .phase::before, .phase:nth-child(3n+1)::before, .phase:nth-child(4)::before, .phase:nth-child(5)::before { display: none; } .phase__t { margin-top: 12px; } .phase__v { min-height: 0; padding-top: 10px; } }
-html[lang="ar"] #how .mo-wh__text { line-height: 1.5; }
+html[lang="ar"] #how .mo-wh__text { line-height: 1.5; font-size: clamp(26px, 2.8vw, 44px); }
 
 .ui-term__head .ui-meta { color: #b4bccb; }
 
 /* ------------------------------------------------------------------ services: three cards */
-@media (min-width: 1024px) { #services .card--row > h3 { min-height: 52px; } #services .card--row > p { min-height: 3lh; } }
+@media (min-width: 1024px) and (max-width: 1399px) { #services .card--row > h3 { min-height: 52px; } }
+@media (min-width: 1024px) { #services .card--row > p { min-height: 3lh; } }
 #services .section-head { max-width: 1000px; }
 #services .panel { --p-h: 336px; }
+@media (max-width: 639px) { #services .card--row > .panel { min-height: 250px; } }
 @media (min-width: 640px) and (max-width: 1279px) { #services { --h: 2; } }
 @media (max-width: 639px) { #services .panel { --p-h: 268px; } }
 
@@ -282,10 +324,10 @@ html[lang="ar"] #how .mo-wh__text { line-height: 1.5; }
 @media (max-width: 639px) { #integrations .dg { min-height: 480px; } }
 
 /* ------------------------------------------------------------------ about: tools and facts */
-.tools { margin-top: var(--s-8); padding: var(--s-6) 0 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
-#about > .wrap { display: flex; flex-direction: column; justify-content: space-between; }
+.tools { margin-top: var(--s-6); padding: var(--s-5) 0 0; border: 0; border-radius: 0; background: none; box-shadow: none; }
+#about > .wrap { display: flex; flex-direction: column; }
 .chips { display: flex; flex-wrap: wrap; gap: 12px; margin-top: var(--s-4); }
-@media (max-width: 639px) { .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .chips .ic-chip { min-width: 0; } .tools { padding: var(--s-4) 0 0; } }
+@media (max-width: 639px) { .chips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); } .chips .ic-chip { min-width: 0; height: 36px; } .tools { padding: var(--s-4) 0 0; } }
 html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
 #about .rows > li { align-items: center; padding-block: var(--s-5); }
 #about .rows > li:first-child { padding-top: var(--s-5); }
@@ -319,25 +361,26 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
     <div class="wrap"><div class="hero-text">
       <div class="hero__c">
         <a class="pill" href="#projects"><i class="live" aria-hidden="true"></i><span data-ar="البورتفوليو">Portfolio</span><span class="muted" data-ar="منذ 2022">Since 2022</span></a>
-        <h1 id="hero-h" data-ar="مطوّر Full&nbsp;Stack">Full-stack developer</h1>
-        <p class="hero__lead" data-ar="أبني مواقع وأنظمة حجز ودفع ونماذج ذكاء اصطناعي، وأربطها بواتساب وOdoo وقواعد البيانات. مطوّر واحد من أول تصميم إلى الإطلاق.">I build websites, booking and payment systems and AI models, and connect them to WhatsApp, Odoo and databases. One developer from first design to launch.</p>
+        <h1 id="hero-h" data-ar='مهندس برمجيات ذكاء اصطناعي <span class="muted">ومطوّر Full&nbsp;Stack</span>'>AI software engineer <span class="muted">and full-stack developer</span></h1>
+        <p class="hero__lead" data-ar="أبني تطبيقات ويب مدعومة بالذكاء الاصطناعي من الألف إلى الياء: قاعدة البيانات، والنشر على السحابة، وميزات الذكاء الاصطناعي التي توجّه الطلبات وتقرأ المستندات.">I build AI-powered web applications end to end: the database, the cloud deployment and the AI features that route requests and read documents.</p>
         <div class="btn-row">
           <a class="btn btn--primary" href="#contact"><span data-ar="تواصل معي">Contact me</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a>
           <a class="btn btn--secondary" href="#projects" data-ar="شاهد المشاريع">See the projects</a>
         </div>
       </div>
-      <div class="hero__window" data-fx="grain-gradient" data-fx-seed="7" role="img" aria-label="Work experience, newest first: meteorological data trainee at the National Center for Meteorology, freelance full-stack developer, programmer, and app UI and UX designer." data-ar-aria-label="الخبرات من الأحدث: متدرب بيانات الأرصاد في المركز الوطني للأرصاد، مطوّر Full Stack مستقل، مبرمج، ومصمم واجهات وتجربة المستخدم.">
+      <div class="hero__window" data-fx="grain-gradient" data-fx-seed="7" role="img" aria-label="Work experience, newest first: full-stack developer at Smart Drive Solutions, meteorological data trainee at the National Center for Meteorology, freelance full-stack developer, programmer, and UI and UX designer." data-ar-aria-label="الخبرات من الأحدث: مطوّر Full Stack في Smart Drive Solutions، متدرب بيانات الأرصاد في المركز الوطني للأرصاد، مطوّر Full Stack مستقل، مبرمج، ومصمم واجهات وتجربة المستخدم.">
         <div class="ly-piece hw" aria-hidden="true">
           <div class="hw__bar"><span class="hw__dots"><i></i><i></i><i></i></span><b>experience.log</b></div>
           <div class="hw__console">
             <div><span class="k">$</span> <span class="v">whoami</span>&nbsp;&nbsp;<span class="v">&gt; adnan_albanna</span></div>
-            <div><span class="k">$</span> <span class="v">stack</span>&nbsp;&nbsp;<span class="t">&gt; Node.js · React · PostgreSQL</span><span class="t more"> · Python</span></div>
+            <div><span class="k">$</span> <span class="v">stack</span>&nbsp;&nbsp;<span class="t">&gt; Node.js · Next.js · PostgreSQL</span><span class="t more"> · AWS · LLM APIs</span></div>
           </div>
           <div class="hw__jobs" data-ly-steps="900">
-            <div class="hw__job"><time>2025</time><p><b data-ar="متدرب بيانات الأرصاد">Meteorological data trainee</b><span data-ar="المركز الوطني للأرصاد">National Center for Meteorology</span></p></div>
-            <div class="hw__job" data-step><time>2024</time><p><b data-ar="مطوّر Full Stack">Full-stack developer</b><span data-ar="عمل حر ومشاريع">Freelance and project work</span></p></div>
-            <div class="hw__job" data-step><time>2023</time><p><b data-ar="مبرمج">Programmer</b><span data-ar="منصة ويب للمطورين">Web platform for developers</span></p></div>
-            <div class="hw__job" data-step><time>2022</time><p><b data-ar="مصمم واجهات وتجربة المستخدم">App UI/UX designer</b><span data-ar="واجهات ويب وجوال">Web and mobile interfaces</span></p></div>
+            <div class="hw__job"><time>2026</time><p><b data-ar="مطوّر Full Stack">Full-stack developer</b><span>Smart Drive Solutions (SDS)</span></p></div>
+            <div class="hw__job" data-step><time>2025</time><p><b data-ar="متدرب بيانات الأرصاد">Meteorological data trainee</b><span data-ar="المركز الوطني للأرصاد">National Center for Meteorology</span></p></div>
+            <div class="hw__job" data-step><time>2024</time><p><b data-ar="مطوّر Full Stack">Full-stack developer</b><span data-ar="عمل حر، عن بُعد">Freelance, remote</span></p></div>
+            <div class="hw__job" data-step><time>2023</time><p><b data-ar="مبرمج">Programmer</b><span data-ar="منصة ويب لـ 30 طالباً">Web platform for 30 students</span></p></div>
+            <div class="hw__job" data-step><time>2022</time><p><b data-ar="مصمم واجهات وتجربة المستخدم">UI/UX designer</b><span data-ar="واجهات ويب وجوال">Web and mobile interfaces</span></p></div>
             <div class="hw__prompt" data-step><span>$</span><i class="hw__caret"></i></div>
           </div>
         </div>
@@ -349,7 +392,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <section class="section" id="projects" style="--h: 1; --hm: 2" aria-labelledby="projects-h">
     <div class="wrap">
       <div class="grid grid--top">
-        <h2 id="projects-h" class="span-6" data-ar="مشاريع من الألف إلى الياء">Projects built end to end</h2>
+        <h2 id="projects-h" class="span-6" data-ar="مشاريع برمجية من الألف إلى الياء">Software projects built end to end</h2>
         <p class="t-lead span-6 start-7" data-ar="اختر مشروعاً لتعرف وظيفته وما بنيته فيه والأدوات التي يعمل بها، ثم افتح الموقع الحي.">Pick a project to see what it does, what I built for it and the tools behind it, then open the live site.</p>
       </div>
       <div class="ui ui-app app fill" data-projects>
@@ -383,15 +426,15 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
             <div class="pj-head"><p class="pj-title" data-ar="صيانتك">Syanatik</p><span class="pj-chip" data-ar="يعمل">Live</span></div>
             <p class="pj-sum" data-ar="منصة بالذكاء الاصطناعي تربط أصحاب السيارات بمراكز الخدمة وموردي قطع الغيار.">An AI-powered platform that connects car owners, service centres and spare-parts suppliers.</p>
             <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></svg><span data-ar="صاحب السيارة">Car owner</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M3 7V5a2 2 0 0 1 2-2h2m10 0h2a2 2 0 0 1 2 2v2m0 10v2a2 2 0 0 1-2 2h-2M7 21H5a2 2 0 0 1-2-2v-2m4-5h10"/></svg><span data-ar="رقم الهيكل">VIN</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg><span data-ar="مطابقة ذكية">AI matching</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg><span data-ar="مراكز الخدمة">Service centres</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12"/><path d="M3.29 7L12 12l8.71-5M7.5 4.27l9 5.15"/></g></svg><span data-ar="قطع الغيار">Spare parts</span></div></div></div>
-            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="بنيت الموقع وميزاته الذكية من الواجهة إلى قاعدة البيانات.">Built the website and its AI features, front end to database.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الواجهة بـ Next.js وقاعدة PostgreSQL على AWS.">Next.js front end, PostgreSQL database, hosted on AWS.</span></li></ul>
-            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Next.js</span><span class="pj-tag">PostgreSQL</span><span class="pj-tag">AWS</span></div><div class="pj-links"><a class="btn btn--primary" href="https://syanatik.com/" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Visit the site</span></a><a class="btn btn--secondary" href="https://app.syanatik.com" target="_blank" rel="noopener"><span data-ar="فتح التطبيق">Open the app</span></a></div></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="العميل يرسل طلب خدمة عبر مسار موجّه، والذكاء الاصطناعي يوجّهه للفريق المناسب.">Customers submit a service request in a guided flow, and AI routes it to the right team.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الواجهة بـ Next.js وقاعدة PostgreSQL على AWS.">Next.js front end, PostgreSQL database, hosted on AWS.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Next.js</span><span class="pj-tag">PostgreSQL</span><span class="pj-tag">AWS</span><span class="pj-tag">LLM APIs</span></div><div class="pj-links"><a class="btn btn--primary" href="https://syanatik.com/" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Visit the site</span></a><a class="btn btn--secondary" href="https://app.syanatik.com" target="_blank" rel="noopener"><span data-ar="فتح التطبيق">Open the app</span></a></div></div>
           </div>
           <div class="pj-pane" role="tabpanel" id="pane-sds" aria-labelledby="tab-sds" hidden>
             <div class="pj-head"><p class="pj-title" data-ar="حلول القيادة الذكية · SDS">SDS · Smart Drive Solutions</p><span class="pj-chip" data-ar="يعمل">Live</span></div>
             <p class="pj-sum" data-ar="موقع الشركة لمنظومة خدمات سيارات بالذكاء الاصطناعي في السعودية.">The company website of an AI-powered automotive services ecosystem in Saudi Arabia.</p>
             <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19 17h2c.6 0 1-.4 1-1v-3c0-.9-.7-1.7-1.5-1.9C18.7 10.6 16 10 16 10s-1.3-1.4-2.2-2.3c-.5-.4-1.1-.7-1.8-.7H5c-.6 0-1.1.4-1.4.9l-1.4 2.9A3.7 3.7 0 0 0 2 12v4c0 .6.4 1 1 1h2"/><circle cx="7" cy="17" r="2"/><path d="M9 17h6"/><circle cx="17" cy="17" r="2"/></g></svg><span data-ar="أصحاب السيارات">Car owners</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14.7 6.3a1 1 0 0 0 0 1.4l1.6 1.6a1 1 0 0 0 1.4 0l3.106-3.105c.32-.322.863-.22.983.218a6 6 0 0 1-8.259 7.057l-7.91 7.91a1 1 0 0 1-2.999-3l7.91-7.91a6 6 0 0 1 7.057-8.259c.438.12.54.662.219.984z"/></svg><span data-ar="مراكز الخدمة">Service centres</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73zm1 .27V12"/><path d="M3.29 7L12 12l8.71-5M7.5 4.27l9 5.15"/></g></svg><span data-ar="الموردون">Suppliers</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg><span data-ar="منصة SDS">SDS platform</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="M12 2a14.5 14.5 0 0 0 0 20a14.5 14.5 0 0 0 0-20M2 12h20"/></g></svg><span data-ar="موقع الشركة">Company website</span></div></div></div>
-            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="موقع يعرّف بالمنصة والفريق وطرق التواصل.">A company site that explains the platform, the team and how to get in touch.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="محتوى بالعربي والإنجليزي.">Arabic and English content.</span></li></ul>
-            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Company site</span><span class="pj-tag">AR + EN</span></div><div class="pj-links"><a class="btn btn--primary" href="https://www.sdsarabia.com/" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Visit the site</span></a></div></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="موقع من 22 صفحة بُني من الخلفية حتى النشر، بـ JavaScript وNext.js وPostgreSQL وAWS.">A 22-page website built from backend to production with JavaScript, Next.js, PostgreSQL and AWS.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="الذكاء الاصطناعي يحلل حاجة كل عميل، والمسار الموجّه يختصر الطلب إلى نحو 40 ثانية.">AI analyzes each customer's need, and the guided flow cuts a request to about 40 seconds.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Next.js</span><span class="pj-tag">PostgreSQL</span><span class="pj-tag">AWS</span></div><div class="pj-links"><a class="btn btn--primary" href="https://www.sdsarabia.com/" target="_blank" rel="noopener"><span data-ar="زيارة الموقع">Visit the site</span></a></div></div>
           </div>
           <div class="pj-pane" role="tabpanel" id="pane-armc" aria-labelledby="tab-armc" hidden>
             <div class="pj-head"><p class="pj-title" data-ar="أفكار الريادة للاستشارات">ARMC consultations</p><span class="pj-chip" data-ar="قيد التنفيذ">In delivery</span></div>
@@ -404,8 +447,8 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
             <div class="pj-head"><p class="pj-title" data-ar="نموذج الطقس الشديد">Severe-weather model</p><span class="pj-chip" data-ar="تدريب">Traineeship</span></div>
             <p class="pj-sum" data-ar="نموذج ذكاء اصطناعي بُني في المركز الوطني للأرصاد.">An AI model built at the National Center for Meteorology.</p>
             <div class="pj-flow"><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2 12L7 2m0 10l5-10m0 10l5-10m0 10l5-10M4.5 7h15M12 16v6"/></svg><span data-ar="محطات الرصد">Stations</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M19.07 4.93A10 10 0 0 0 6.99 3.34M4 6h.01M2.29 9.62a10 10 0 1 0 19.02-1.27"/><path d="M16.24 7.76a6 6 0 1 0-8.01 8.91M12 18h.01m5.98-6.34a6 6 0 0 1-2.22 5.01"/><circle cx="12" cy="12" r="2"/><path d="m13.41 10.59l5.66-5.66"/></g></svg><span data-ar="الرادار">Radar</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M18 12a6 6 0 0 0-6-6m-9.176 4.459a8 8 0 0 0 10.717 10.717c.558-.276.623-1.012.183-1.452l-9.448-9.448c-.44-.44-1.176-.375-1.452.183M22 12A10 10 0 0 0 12 2M9 15l4-4"/></svg><span data-ar="السبر الجوي">Radiosonde</span></div></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-node pj-node--core"><img class="ic" src="assets/icons/python.svg" alt="" data-icon="python" width="24" height="24" loading="lazy" decoding="async"><span data-ar="نموذج ذكاء اصطناعي">AI model</span></div><span class="pj-arrow"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 12h14m-7-7l7 7l-7 7"/></svg></span><div class="pj-col"><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 14.899A7 7 0 1 1 15.71 8h1.79a4.5 4.5 0 0 1 2.5 8.242M16 14v6m-8-6v6m4-4v6"/></svg><span data-ar="أمطار غزيرة">Heavy rain</span></div><div class="pj-node"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12.8 19.6A2 2 0 1 0 14 16H2m15.5-8a2.5 2.5 0 1 1 2 4H2m7.8-7.6A2 2 0 1 1 11 8H2"/></svg><span data-ar="عواصف رملية">Sandstorms</span></div></div></div>
-            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="بنيت نموذجاً يتوقع الأمطار الغزيرة والعواصف الرملية.">Built a model that predicts heavy rain and sandstorms.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="عملت على بيانات المحطات والرادار والسبر الجوي.">Worked with station, radar and radiosonde data.</span></li></ul>
-            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Python</span><span class="pj-tag">Meteorological data</span></div><span class="pj-soon"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg><span data-ar="بُني في المركز، بلا صفحة عامة">Built at the NCM, no public page</span></span></div>
+            <ul class="pj-built"><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="نموذج دُرّب على 4 أشهر من سجلات الطقس، يتوقع الأمطار الغزيرة والعواصف الرملية بدقة نحو 80%.">A model trained on 4 months of weather records predicts heavy rain and sandstorms with about 80% accuracy.</span></li><li><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m16 9l-5.5 5.5L8 12"/></g></svg><span data-ar="ربطت البيانات بتقارير Oracle APEX وأعددت تقارير METAR وTAF للطيران.">Fed the data into Oracle APEX reports and prepared METAR and TAF aviation weather reports.</span></li></ul>
+            <div class="pj-foot"><div class="pj-tags"><span class="pj-tag">Python</span><span class="pj-tag">Oracle APEX</span><span class="pj-tag">GIS</span></div><span class="pj-soon"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg><span data-ar="بُني في المركز، بلا صفحة عامة">Built at the NCM, no public page</span></span></div>
           </div>
         </div>
       </div>
@@ -416,37 +459,47 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <section class="section statement" id="how" style="--hm: 2" data-moment="word-highlight" aria-label="How I work" data-ar-aria-label="طريقة عملي">
     <div class="wrap">
       <p class="t-label" data-ar="طريقة عملي">How I work</p>
-      <p class="mo-wh__text" data-ar="أبني كل شيء بنفسي: التصميم وقاعدة البيانات والدفع، و<strong>رسالة واتساب</strong> التي تخبر العميل بأن طلبه تمت الموافقة عليه.">I build the whole thing myself: the design, the database, the payment and the <strong>WhatsApp message</strong> that tells the customer the request is approved.</p>
+      <p class="mo-wh__text" data-ar="أبني كل شيء بنفسي: التصميم وقاعدة البيانات والذكاء الاصطناعي الذي يوجّه كل طلب، و<strong>رسالة واتساب</strong> التي تخبر العميل بأن طلبه تمت الموافقة عليه.">I build the whole thing myself: the design, the database, the AI that routes each request and the <strong>WhatsApp message</strong> that tells the customer it is approved.</p>
       <ol class="how-flow">
         <li class="phase">
           <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M2.992 16.342a2 2 0 0 1 .094 1.167l-1.065 3.29a1 1 0 0 0 1.236 1.168l3.413-.998a2 2 0 0 1 1.099.092a10 10 0 1 0-4.777-4.719"/></g></svg></span><span class="phase__n">01</span></div>
           <p class="phase__t" data-ar="التخطيط">Plan</p>
           <p class="phase__s" data-ar="المتطلبات والنطاق">Requirements and scope</p>
+          <p class="phase__d" data-ar="أتفق مع العميل على المستخدمين والبيانات وما يحتاجه كل طلب قبل كتابة أي كود.">We agree on the users, the data and what each request needs before any code is written.</p>
           <div class="phase__v v-chat" aria-hidden="true"><i class="me"></i><i class="bot"></i><span><b></b><b></b></span></div>
+          <div class="phase__f"><b dir="ltr">20+</b><span data-ar="عميل عن بُعد">remote clients</span></div>
         </li>
         <li class="phase">
           <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="m18 13l-.654-4.736a4 4 0 0 0-2.756-3.266l-9.163-2.9a2 2 0 0 0-2.017.493l-.82.819a2 2 0 0 0-.492 2.017l2.9 9.163a4 4 0 0 0 3.266 2.756L13 18"/><path d="M18.648 12.352a1.205 1.205 0 0 1 1.704 0l1.296 1.296a1.205 1.205 0 0 1 0 1.704l-6.296 6.296a1.205 1.205 0 0 1-1.704 0l-1.296-1.296a1.205 1.205 0 0 1 0-1.704zM3 3l6.586 6.586"/><circle cx="11" cy="11" r="2"/></g></g></svg></span><span class="phase__n">02</span></div>
           <p class="phase__t" data-ar="التصميم">Design</p>
           <p class="phase__s" data-ar="عربي وإنجليزي">Arabic and English</p>
+          <p class="phase__d" data-ar="نماذج Figma تتحول إلى صفحات متجاوبة تعمل على الجوال والحاسب.">Figma prototypes become responsive pages that work on phones and desktops.</p>
           <div class="phase__v v-wire" aria-hidden="true"><i class="bar"></i><i class="hero"></i><i class="col"></i><i class="col"></i><i class="btn"></i></div>
+          <div class="phase__f"><b dir="ltr">22</b><span data-ar="صفحة في موقع SDS">pages on the SDS website</span></div>
         </li>
         <li class="phase">
           <div class="phase__h"><span class="phase__ic"><img class="ic" src="assets/icons/postgres.svg" alt="" data-icon="postgres" width="23" height="24" loading="lazy" decoding="async"></span><span class="phase__n">03</span></div>
           <p class="phase__t" data-ar="البناء">Build</p>
           <p class="phase__s" data-ar="الموقع وقاعدة البيانات">Site and database</p>
+          <p class="phase__d" data-ar="صفحات Next.js وواجهات REST بـ Node.js وقاعدة PostgreSQL تناسب البيانات.">Next.js pages, REST APIs in Node.js and a PostgreSQL schema that fits the data.</p>
           <div class="phase__v v-code" aria-hidden="true" dir="ltr"><span><em>POST</em> /book</span><span><em>INSERT</em> bookings</span><span class="ok">200 OK</span></div>
+          <div class="phase__f phase__f--tools"><span class="ic-chip"><img class="ic ic-ink" src="assets/icons/nextjs.svg" alt="" data-icon="nextjs" width="24" height="24" loading="lazy" decoding="async">Next.js</span><span class="ic-chip"><img class="ic" src="assets/icons/nodejs.svg" alt="" data-icon="nodejs" width="21" height="24" loading="lazy" decoding="async">Node.js</span><span class="ic-chip"><img class="ic" src="assets/icons/postgres.svg" alt="" data-icon="postgres" width="23" height="24" loading="lazy" decoding="async">PostgreSQL</span></div>
         </li>
         <li class="phase">
-          <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="14" x="2" y="5" rx="2"/><path d="M2 10h20M6 14h2"/></g></svg></span><span class="phase__n">04</span></div>
-          <p class="phase__t" data-ar="الدفع">Payment</p>
-          <p class="phase__s" data-ar="بطاقة وفاتورة">Card and invoice</p>
+          <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg></span><span class="phase__n">04</span></div>
+          <p class="phase__t" data-ar="الربط">Connect</p>
+          <p class="phase__s" data-ar="ذكاء اصطناعي ودفع وواتساب">AI, payment, WhatsApp</p>
+          <p class="phase__d" data-ar="نماذج لغوية توجّه كل طلب للفريق المناسب، ويُربط معها الدفع ورمز التحقق وواتساب.">LLM APIs route each request to the right team. Payment, SMS codes and WhatsApp plug in.</p>
           <div class="phase__v v-pay" aria-hidden="true"><i class="card"></i><span class="paid"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg><b dir="ltr">Paid</b></span></div>
+          <div class="phase__f"><b dir="ltr">~40 s</b><span data-ar="لإكمال طلب الخدمة">to complete a service request</span></div>
         </li>
         <li class="phase">
           <div class="phase__h"><span class="phase__ic"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09"/><path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z"/><path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05"/></g></g></svg></span><span class="phase__n">05</span></div>
           <p class="phase__t" data-ar="الإطلاق">Launch</p>
           <p class="phase__s" data-ar="على نطاقه الخاص">On its own domain</p>
+          <p class="phase__d" data-ar="نشر على AWS ومراجعة الكود على GitHub، ثم متابعة الموقع وإصلاحه بعد الإطلاق.">Deployed on AWS with code reviews on GitHub, then kept running after launch.</p>
           <div class="phase__v v-live" aria-hidden="true" dir="ltr"><span class="url"><i class="dot"></i>yourdomain.com</span><i class="line"></i><i class="line s"></i></div>
+          <div class="phase__f phase__f--tools"><span class="ic-chip"><img class="ic" src="assets/icons/aws.svg" alt="" data-icon="aws" width="40" height="24" loading="lazy" decoding="async">AWS</span><span class="ic-chip"><img class="ic ic-ink" src="assets/icons/github.svg" alt="" data-icon="github" width="25" height="24" loading="lazy" decoding="async">GitHub</span></div>
         </li>
       </ol>
     </div>
@@ -456,12 +509,12 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <section class="section" id="services" style="--hm: 2" aria-labelledby="services-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="services-h" data-ar='مواقع ومدفوعات ونماذج ذكاء اصطناعي. <span class="muted">من مطوّر واحد.</span>'>Websites, payments and AI models. <span class="muted">Built by one developer.</span></h2>
+        <h2 id="services-h" data-ar='منصات ويب وميزات ذكاء اصطناعي. <span class="muted">من مطوّر واحد.</span>'>Web platforms and AI features. <span class="muted">Built by one developer.</span></h2>
       </div>
       <div class="grid">
         <article class="card card--row span-4">
-          <h3 data-ar="يبني مواقع بالعربي والإنجليزي">Builds websites in Arabic and English</h3>
-          <p data-ar="نماذج حجز ولوحة تحكم وصفحات سريعة على نطاق خاص بها.">Booking forms, an admin dashboard and fast pages on its own domain.</p>
+          <h3 data-ar="يبني مواقع ومنصات كاملة">Builds complete websites and platforms</h3>
+          <p data-ar="صفحات Next.js وواجهات Node.js وقاعدة PostgreSQL على AWS، بالعربي والإنجليزي.">Next.js pages, Node.js APIs and a PostgreSQL database on AWS, in Arabic and English.</p>
           <div class="panel panel--flush">
             <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:340px;--ax:max(24px, 50% - 170px);--ay:36px;--ay-sm:16px" data-ui-loop>
               <div class="ui ui-panel ui-checks" data-ui="checklist">
@@ -469,9 +522,9 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
                 <div class="ui-checks__bar"><i data-checks-bar style="--k:0.6"></i></div>
                 <ul class="ui-checks__list">
                   <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="صفحات بالعربي والإنجليزي">Arabic and English pages</span></li>
-                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="نموذج الحجز">Booking form</span></li>
+                  <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="نموذج طلب موجَّه">Guided request form</span></li>
                   <li class="ui-check is-done"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="لوحة التحكم">Admin dashboard</span></li>
-                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="ربط النطاق">Connect the domain</span></li>
+                  <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="النشر على AWS">Deploy on AWS</span></li>
                   <li class="ui-check"><span class="ui-check__box"><svg viewBox="0 0 16 16"><path d="m4.5 8.2 2.3 2.3 4.7-5"/></svg></span><span class="ui-check__label" data-ar="الإطلاق">Launch</span></li>
                 </ul>
               </div>
@@ -479,12 +532,14 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
           </div>
         </article>
         <article class="card card--row span-4">
-          <h3 data-ar="يستقبل المدفوعات ويرسل تحديثات واتساب">Takes payments and sends WhatsApp updates</h3>
-          <p data-ar="دفع بالبطاقة عند الحجز، وفاتورة بالبريد وواتساب، ورمز تحقق للعميل.">Card payment at booking, an invoice by email and WhatsApp, and an SMS code to verify the customer.</p>
+          <h3 data-ar="يربط الذكاء الاصطناعي والدفع وواتساب">Connects AI, payments and WhatsApp</h3>
+          <p data-ar="نماذج لغوية تقرأ كل طلب وتوجّهه للفريق المناسب، ويحيط به الدفع والفاتورة ورمز التحقق.">LLM APIs read each request and send it to the right team, with payment, an invoice and an SMS code around it.</p>
           <div class="panel panel--flush">
-            <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:380px;--ax:max(24px, 50% - 190px);--ay:calc(100% - 196px);--ay-sm:calc(100% - 196px)">
+            <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:380px;--ax:max(24px, 50% - 190px);--ay:24px;--ay-sm:16px">
               <div class="ui ui-notify" data-ui="notify">
                 <ul class="ui-notify__list" data-notify-list>
+                  <li class="ui-note"><span class="ui-note__ico"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M12 13h4m-4 5h6a2 2 0 0 1 2 2v1M12 8h8m-8 1a4.17 4.17 0 0 1-3 4m7-5V5a2 2 0 0 1 2-2M6 18a4 4 0 0 1-2-7.465"/><path d="M6.004 5.125a4 4 0 0 0-2.526 5.77"/><path d="M6.294 6.294A3 3 0 1 1 12 5v13a4 4 0 1 1-7.967-.518"/><circle cx="16" cy="13" r=".5" fill="currentColor"/><circle cx="18" cy="3" r=".5" fill="currentColor"/><circle cx="20" cy="21" r=".5" fill="currentColor"/><circle cx="20" cy="8" r=".5" fill="currentColor"/></g></svg></span><span class="ui-note__text"><span class="ui-note__title"><span data-ar="تم تحليل الطلب">Request analyzed</span></span><span class="ui-note__body" data-ar="بواسطة نموذج لغوي">By a language model</span></span></li>
+                  <li class="ui-note"><span class="ui-note__ico"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2M16 3.128a4 4 0 0 1 0 7.744M22 21v-2a4 4 0 0 0-3-3.87"/><circle cx="9" cy="7" r="4"/></g></svg></span><span class="ui-note__text"><span class="ui-note__title"><span data-ar="وُجّه للفريق">Routed to the team</span></span><span class="ui-note__body" data-ar="جاهز للمعالجة">Ready to process</span></span></li>
                   <li class="ui-note"><span class="ui-note__ico"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M20 6L9 17l-5-5"/></svg></span><span class="ui-note__text"><span class="ui-note__title"><span data-ar="تم استلام الدفعة">Payment received</span></span><span class="ui-note__body" data-ar="تأكد الحجز">Booking confirmed</span></span></li>
                   <li class="ui-note"><span class="ui-note__ico"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M22 17a2 2 0 0 1-2 2H6.828a2 2 0 0 0-1.414.586l-2.202 2.202A.71.71 0 0 1 2 21.286V5a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2z"/></svg></span><span class="ui-note__text"><span class="ui-note__title"><span data-ar="أُرسلت الفاتورة">Invoice sent</span></span><span class="ui-note__body" data-ar="بالبريد وعلى واتساب">By email and on WhatsApp</span></span></li>
                   <li class="ui-note"><span class="ui-note__ico"><svg class="gl" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><g fill="none" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 13c0 5-3.5 7.5-7.66 8.95a1 1 0 0 1-.67-.01C7.5 20.5 4 18 4 13V6a1 1 0 0 1 1-1c2 0 4.5-1.2 6.24-2.72a1.17 1.17 0 0 1 1.52 0C14.51 3.81 17 5 19 5a1 1 0 0 1 1 1z"/><path d="m9 12l2 2l4-4"/></g></svg></span><span class="ui-note__text"><span class="ui-note__title"><span data-ar="تم التحقق من الرقم">Number verified</span></span><span class="ui-note__body" data-ar="برمز نصي">By SMS code</span></span></li>
@@ -494,22 +549,23 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
           </div>
         </article>
         <article class="card card--row span-4">
-          <h3 data-ar="يدرّب نماذج الذكاء الاصطناعي">Trains AI models</h3>
-          <p data-ar="رؤية حاسوبية وقراءة نصوص وميزات نماذج لغوية، من البيانات إلى نموذج يعمل.">Computer vision, OCR and language-model features, from the data to a working model.</p>
+          <h3 data-ar="يبني نماذج وميزات ذكاء اصطناعي">Builds AI models and features</h3>
+          <p data-ar="توقّع الطقس، وقراءة المستندات الممسوحة، وتوجيه الطلبات بنماذج لغوية، من البيانات إلى نموذج يعمل.">Weather prediction, OCR on scanned documents and LLM request routing, from the data to a working model.</p>
           <div class="panel panel--flush">
             <div class="stage stage--fade-b"><div class="at-rise fit" style="--fit-max:440px;--ax:max(24px, 50% - 220px);--ay:32px;--ay-sm:16px">
               <div class="ui ui-panel ui-term" data-ui="terminal-run" dir="ltr">
-                <div class="ui-term__head"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-term__title">vision/model</span><span class="ui-meta">python</span><span class="ui-spacer"></span></div>
+                <div class="ui-term__head"><span class="ui-dots" aria-hidden="true"><i></i><i></i><i></i></span><span class="ui-term__title">ai/weather-model</span><span class="ui-meta">python</span><span class="ui-spacer"></span></div>
                 <div class="ui-term__screen" data-term-screen>
                   <div class="ui-term__track" data-term-track>
-                    <div class="ui-term__ln ui-term__cmd"><span class="ui-term__cwd">~/vision</span><span class="ui-term__sig">$</span><span class="ui-term__typed" data-term-cmd>python train.py</span></div>
-                    <div class="ui-term__ln ui-term__meter" data-term-out data-term-meter><span class="ui-term__bar" style="--p:1"><i></i></span><span class="ui-term__count" data-term-count>3 of 3 steps</span></div>
-                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">data/prepare</span></div>
+                    <div class="ui-term__ln ui-term__cmd"><span class="ui-term__cwd">~/ncm</span><span class="ui-term__sig">$</span><span class="ui-term__typed" data-term-cmd>python train.py</span></div>
+                    <div class="ui-term__ln ui-term__meter" data-term-out data-term-meter><span class="ui-term__bar" style="--p:1"><i></i></span><span class="ui-term__count" data-term-count>4 of 4 steps</span></div>
+                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">data/weather-records</span></div>
+                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">features/prepare</span></div>
                     <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">model/train</span></div>
-                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">model/evaluate</span></div>
+                    <div class="ui-term__ln ui-term__log" data-term-out data-term-step><svg class="ui-term__tick" viewBox="0 0 16 16" aria-hidden="true"><path d="m3.5 8.4 2.8 2.8 6.2-6.4"/></svg><span class="ui-term__path">model/evaluate · ~80%</span></div>
                     <div class="ui-term__ln ui-term__gap" data-term-out aria-hidden="true"></div>
                     <div class="ui-term__ln ui-term__done" data-term-out data-term-done><span class="ui-term__ok"><svg viewBox="0 0 16 16" aria-hidden="true"><path d="m4.5 8.3 2.4 2.4 4.6-5"/></svg></span><b>Done</b></div>
-                    <div class="ui-term__ln ui-term__cmd" data-term-next><span class="ui-term__cwd">~/vision</span><span class="ui-term__sig">$</span><span class="ui-term__typed"></span><i class="ui-term__caret" aria-hidden="true"></i></div>
+                    <div class="ui-term__ln ui-term__cmd" data-term-next><span class="ui-term__cwd">~/ncm</span><span class="ui-term__sig">$</span><span class="ui-term__typed"></span><i class="ui-term__caret" aria-hidden="true"></i></div>
                   </div>
                 </div>
               </div>
@@ -524,10 +580,10 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
   <section class="section ground-inverse" id="integrations" data-moment="line-carries-colour" data-moment-opts='{"from": "base"}' aria-labelledby="integrations-h">
     <div class="wrap">
       <div class="section-head">
-        <h2 id="integrations-h" data-ar="مرتبط بواتساب وOdoo وبوابات الدفع">Connected to WhatsApp, Odoo and payment gateways</h2>
+        <h2 id="integrations-h" data-ar="ربط الذكاء الاصطناعي وواتساب وOdoo والدفع">Integrations with AI, WhatsApp, Odoo and payments</h2>
         <p data-ar="الطلبات والمدفوعات والرسائل تنتقل بين أدواتك تلقائياً.">Requests, payments and messages flow between your tools.</p>
       </div>
-      <div class="dg" data-diagram='{"layout":"hub","size":"band","alt":"The website connects WhatsApp, Odoo, a payment gateway, SMS codes, PostgreSQL and AWS.","center":{"label":"The website","icon":"ui:globe"},"spokes":[{"label":"WhatsApp","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"Payment gateway","icon":"ui:credit-card"},{"label":"SMS code","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"}]}' data-ar-data-diagram='{"layout":"hub","size":"band","alt":"الموقع يربط واتساب وOdoo وبوابة الدفع ورموز التحقق وPostgreSQL وAWS.","center":{"label":"الموقع","icon":"ui:globe"},"spokes":[{"label":"واتساب","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"بوابة الدفع","icon":"ui:credit-card"},{"label":"رمز التحقق","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"}]}'></div>
+      <div class="dg" data-diagram='{"layout":"hub","size":"band","alt":"The website connects WhatsApp, Odoo, a payment gateway, SMS codes, PostgreSQL, AWS and LLM APIs.","center":{"label":"The website","icon":"ui:globe"},"spokes":[{"label":"WhatsApp","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"Payment gateway","icon":"ui:credit-card"},{"label":"SMS code","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"},{"label":"LLM APIs","icon":"ui:brain-circuit"}]}' data-ar-data-diagram='{"layout":"hub","size":"band","alt":"الموقع يربط واتساب وOdoo وبوابة الدفع ورموز التحقق وPostgreSQL وAWS والنماذج اللغوية.","center":{"label":"الموقع","icon":"ui:globe"},"spokes":[{"label":"واتساب","icon":"whatsapp"},{"label":"Odoo","icon":"odoo"},{"label":"بوابة الدفع","icon":"ui:credit-card"},{"label":"رمز التحقق","icon":"ui:smartphone"},{"label":"PostgreSQL","icon":"postgres"},{"label":"AWS","icon":"aws"},{"label":"نماذج لغوية","icon":"ui:brain-circuit"}]}'></div>
     </div>
   </section>
 
@@ -537,16 +593,21 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
       <div class="grid grid--top">
         <div class="span-5">
           <h2 id="about-h" data-ar="نبذة عن عدنان: الخلفية والشهادات">About Adnan: background and certifications</h2>
-          <p class="t-lead" style="margin-top: var(--s-5)" data-ar="خريج تقنية المعلومات من الجامعة العربية المفتوحة، ومعتمد في Oracle APEX وOracle Cloud.">Information technology graduate of the Arab Open University, certified in Oracle APEX and Oracle Cloud.</p>
+          <p class="t-lead" style="margin-top: var(--s-5)" data-ar="خريج تقنية المعلومات من الجامعة العربية المفتوحة، ومطوّر Oracle APEX معتمد.">Information technology graduate of the Arab Open University and certified Oracle APEX developer.</p>
           <div class="btn-row" style="margin-top: var(--s-6)"><a class="btn btn--primary" href="#contact"><span data-ar="تواصل معي">Contact me</span><svg class="m-arrow" viewBox="0 0 12 12" aria-hidden="true"><path class="m-arrow__stem" d="M1 6h8"/><path class="m-arrow__head" d="M4.5 2.5 8 6l-3.5 3.5"/></svg></a></div>
+          <dl class="facts">
+            <div class="fact"><dt dir="ltr">~80%</dt><dd data-ar="دقة نموذج الطقس في المركز الوطني للأرصاد">accuracy of the NCM weather model</dd></div>
+            <div class="fact"><dt dir="ltr">12</dt><dd data-ar="طلاب تقنيين دربتهم">technical students trained</dd></div>
+            <div class="fact"><dt dir="ltr">4</dt><dd data-ar="مواقع لعملاء ما زالت تعمل">client websites still live</dd></div>
+            <div class="fact"><dt dir="ltr">2nd</dt><dd data-ar="المركز في مسابقة وطنية للذكاء الاصطناعي">place in a national AI competition</dd></div>
+          </dl>
         </div>
         <ul class="rows span-6 start-7">
-          <li><span class="rows__name" data-ar="المركز الثاني في مسابقة وطنية للذكاء الاصطناعي">2nd place, national AI competition</span><span class="rows__value" data-ar="السعودية">Saudi Arabia</span></li>
-          <li><span class="rows__name">Oracle APEX Developer Professional</span><span class="rows__value">Oracle</span></li>
-          <li><span class="rows__name">OCI Developer Professional 2025</span><span class="rows__value">Oracle</span></li>
+          <li><span class="rows__name" data-ar="تطبيق «آية على مقاسي» بالذكاء الاصطناعي للصم وضعاف السمع">Aya Ala Maqasi: AI app for the deaf and hard of hearing</span><span class="rows__value" data-ar="المسابقة الوطنية للذكاء الاصطناعي 2025">National AI Competition, 2025</span></li>
+          <li><span class="rows__name">Oracle APEX Developer Professional</span><span class="rows__value" data-ar="Oracle 2026">Oracle, 2026</span></li>
+          <li><span class="rows__name" data-ar="OCI Developer Professional (مسار تعلّم)">OCI Developer Professional (learning path)</span><span class="rows__value" data-ar="Oracle 2026">Oracle, 2026</span></li>
           <li><span class="rows__name" data-ar="بكالوريوس تقنية المعلومات والحوسبة">B.Sc. Information Technology and Computing</span><span class="rows__value" data-ar="الجامعة العربية المفتوحة">Arab Open University</span></li>
-          <li><span class="rows__name" data-ar="متدرب في بيانات الأرصاد">Meteorological data trainee</span><span class="rows__value" data-ar="المركز الوطني للأرصاد">National Center for Meteorology</span></li>
-          <li><span class="rows__name" data-ar="أكثر من 20 موقعاً ونظاماً لعملاء">20+ websites and systems for clients</span><span class="rows__value" data-ar="عمل حر">Freelance</span></li>
+          <li><span class="rows__name" data-ar="اللغات">Languages</span><span class="rows__value" data-ar="العربية لغة أم، الإنجليزية مهنية">Arabic native, English professional</span></li>
         </ul>
       </div>
       <div class="tools ui ui-panel">
@@ -591,7 +652,7 @@ html[dir="rtl"] .ic-chip--lg { padding: 0 10px 0 16px; }
       <div class="grid">
         <div class="span-3 stack-4">
           <a class="nav__logo" href="#top"><span class="mark" data-mark="stack" aria-hidden="true"></span><span data-ar="عدنان البنا">Adnan Albanna</span></a>
-          <p class="footer__lede" data-ar="مطوّر Full Stack.">Full-stack developer.</p>
+          <p class="footer__lede" data-ar="مهندس برمجيات ذكاء اصطناعي ومطوّر Full Stack.">AI software engineer and full-stack developer.</p>
         </div>
         <div class="span-3 footer__col"><h3 data-ar="الأعمال">Work</h3><ul><li><a href="#projects" data-ar="المشاريع">Projects</a></li><li><a href="#services" data-ar="ما أبنيه">What I build</a></li></ul></div>
         <div class="span-3 footer__col"><h3 data-ar="المزيد">More</h3><ul><li><a href="#integrations" data-ar="التكاملات">Integrations</a></li><li><a href="#about" data-ar="نبذة">About</a></li></ul></div>

@@ -42,6 +42,7 @@
       t.setAttribute('lang', l === 'ar' ? 'en' : 'ar');
       t.setAttribute('aria-label', l === 'ar' ? 'Switch to English' : 'التبديل إلى العربية');
     }
+    requestAnimationFrame(function () { fitLog(); });
   }
 
   apply(lang);
@@ -69,4 +70,23 @@
     u.searchParams.delete('lang');
     location.replace(u.pathname + (u.search || '') + u.hash);
   });
+  // hero log: only the rows that fit whole inside the window show, so the frame never cuts a line in half
+  var logWin = document.querySelector('.hero__window');
+  var logRows = [].slice.call(document.querySelectorAll('.hw__job'));
+  var logPrompt = document.querySelector('.hw__jobs .hw__prompt');
+  function fitLog() {
+    if (!logWin || !logRows.length) return;
+    var all = logRows.concat(logPrompt ? [logPrompt] : []);
+    all.forEach(function (el) { el.removeAttribute('data-fit'); });
+    var lim = logWin.getBoundingClientRect().bottom - 1;
+    for (var i = all.length - 1; i >= 0; i--) {
+      if (all[i].getBoundingClientRect().bottom > lim) all[i].setAttribute('data-fit', 'off'); else break;
+    }
+  }
+  var fitTimer;
+  function fitSoon() { clearTimeout(fitTimer); fitTimer = setTimeout(fitLog, 120); }
+  window.addEventListener('resize', fitSoon);
+  window.addEventListener('load', function () { fitLog(); setTimeout(fitLog, 1100); });
+  if (document.fonts && document.fonts.ready) document.fonts.ready.then(fitLog);
+  window.__fitLog = fitLog;
 })();
